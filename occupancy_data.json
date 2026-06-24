@@ -1,0 +1,3142 @@
+[
+  {
+    "sno": "1",
+    "occupancy": "Engineering Workshop - Clock / Watch Manufacturing",
+    "iib_code": "2227",
+    "sub_bifurcation": "Engineering Workshop - Watch Manufacturing\nEngineering Workshop - Clock Manufacturing",
+    "guidewords": "Clocks, Watches ,Chronometer,Timepiece,Timer,Watch\nAlarm Clock,Atomic clock,Clepsydra,Clock,Grandfather Clock,Cuckoo clock,Sandglass,Ticker,Watch Oils, Watch Springs, Watch Jewels, Sapphire Crystal, Balance Wheel, Escapement, Hairspring, Pallet Fork, Gear Train, Tourbillon, Chronometer, Cuckoo Clock, Grandfather Clock, Mantel Clock, Alarm Clock, Quartz Movement, Automatic Movement, Mechanical Movement",
+    "category": "Manufacturing",
+    "process": "Horological micro-machining, synthetic jewel insertion, hairspring coiling, balance poising, escapement setting, movement train assembly, quartz module integration, movement casing-up",
+    "row_order": 1
+  },
+  {
+    "sno": "2",
+    "occupancy": "Engineering Workshop - Metal Extraction",
+    "iib_code": "2225",
+    "sub_bifurcation": "Engineering Workshop - Ore Processing\n\nEngineering Workshop - Metallurgy\t\n",
+    "guidewords": "Pelletizing,Benefication,Mining, Minerals processing, Iron ore processing, Unreactive metals such as gold extraction, Metal refining, metal alloys   Froth flotation, leaching, and electrowinning ,Ore Processing, Smelting, Roasting, Leaching, Electrowinning, Blast Furnace, Reverberatory Furnace, Converter, Anode Slime, Cathode Plates, Metal Ingot, Ore Concentrate, Doré Bar",
+    "category": "Manufacturing",
+    "process": "Comminution, mineral liberation, froth concentration, fines agglomeration, matte conversion, molten bath reduction, pregnant liquor purification, electrolytic deposition, cathode stripping",
+    "row_order": 2
+  },
+  {
+    "sno": "3",
+    "occupancy": "Engineering Workshop - Pipe Extruding 2224",
+    "iib_code": "2224",
+    "sub_bifurcation": "Engineering Workshop - Pipe Compressive Forming\nEngineering Workshop - Forging Unit\nEngineering Workshop - Casting Unit",
+    "guidewords": "Extrusion , Hydraulic and ERV, Seamless Pipes, Foundries,Press Braking, Forging , Casting, Stamping, Aluminium sectional profiles,Punching or embossing, Hot dip galvenizing ,Extrusion Press, Seamless Pipe, ERW Pipe, Spiral Pipe, API 5L, ASTM A53, ASTM A106, Aluminum Alloy Pipe, Copper Tube, Brass Tube, Pipe Mill, Drawing Bench",
+    "category": "Manufacturing",
+    "process": "Hollow billet piercing, rotary piercing, mandrel mill rolling, electric resistance seam welding, helical seam forming, weld bead scarfing, tube cold drawing, hydrostatic proof testing",
+    "row_order": 3
+  },
+  {
+    "sno": "4",
+    "occupancy": "Engineering Workshop - Steel Plants 2222",
+    "iib_code": "2222",
+    "sub_bifurcation": "Engineering Workshop - Steelmaking Plants\nEngineering Workshop - Steel Products Manufacturing\n",
+    "guidewords": "Integrated steel plant, Billets, Ingots,Scrap metals, Electrical arc or induction furnace, Foundry, Pigiron, Oxygen process, Ingots, Ferrrous metal production, Continous casting, DRI,Basic oxygen and blast furnace,Blast Furnace, Basic Oxygen Furnace, Electric Arc Furnace, Continuous Casting, Hot Rolling, Cold Rolling, Pig Iron, Steel Ingot, Bloom, Billet, Slab, Ferroalloys",
+    "category": "Manufacturing",
+    "process": "Hot metal tapping, direct reduction kiln operation, scrap charge melting, oxygen converter refining, secondary ladle metallurgy, vacuum degassing, tundish pouring, slab strand casting, cold reduction rolling",
+    "row_order": 4
+  },
+  {
+    "sno": "5",
+    "occupancy": "Engineering Workshop - Structural Steel fabricators ",
+    "iib_code": "2075",
+    "sub_bifurcation": "Engineering Workshop - Heavy Engineering Fabrication\nEngineering Workshop - Light Engineering Fabrication\nEngineering Workshop - Structural Steel Fabrication\n",
+    "guidewords": "Power generation equipment, industrial machinery or capital goods, aircraft building, transport equipment, rail equipment, and ship building, air-brakes, drum, LPG cylinders, switch gears, electric motors, exhausters manufacturing of barrels, lamps, containers, cables machine tools components & instruments, Transmission and electrifications towers.,Steel Beams, Angles, Channels, Fabricated Frames, Welding, Structural Components, Plasma Cutter",
+    "category": "Manufacturing",
+    "process": "CNC profile cutting, beam-line drilling, beam coping, section notching, structural fit-up, submerged arc joining, built-up section fabrication, lattice tower fabrication, abrasive blast cleaning",
+    "row_order": 5
+  },
+  {
+    "sno": "6",
+    "occupancy": "Engineering Workshop (Others)",
+    "iib_code": "2076",
+    "sub_bifurcation": "Engineering Workshop - Auto parts manufacturing \nEngineering Workshop - Heavy Machining work\nEngineering workshop - Light Machining work\nEngineering workshop - Motor Vehicle Garages\nEngineering Workshop - Valves and related goods \nEngineering Workshop - Brass work\nEngineering Workshop - Transformer Mfg",
+    "guidewords": "Lathe machining work, milling, Grinding,Drilling ,shaper, broaching ,shearing, planer,drill press etc. Carbide cutting tools, Modern CNC machines , Threading of metal parts, sharpening,,Steel sections, Machining consumables, Cutting fluids, Machined/ Fabricated components",
+    "category": "Manufacturing",
+    "process": "Job-work turning, shaft turning, bush boring, flange facing, keyway broaching, valve seat machining, auto-component reconditioning, pump shaft rebuilding, gearbox part reconditioning",
+    "row_order": 6
+  },
+  {
+    "sno": "7",
+    "occupancy": "Engineering Workshop Ferro Plants",
+    "iib_code": "2226",
+    "sub_bifurcation": "Engineering Workshop - Ferro Plants",
+    "guidewords": "Al and Si Reduction, Submerged arf furnace, High carbon ferro Mn, ferromolybdenum and ferrotungsten, Ferroy alloys, termite process,o\tFerro Chrome Extra Low Carbon,Ferro Chrome Low Carbon,Ferro Chrome Low Carbon (Nitrate),\tFerro Chrome High Carbon (C:4 - 6),Ferro Chrome High Carbon,Ferro Chrome Extra High Carbon,Ferro Molybdenum,Ferro Columbium / Niobium,Ferro Vanadium,\tFerro Silicon (Stabilised) / Ferro Silicon Atomized,Ferro Tungsten,Ferro Titanium,Ferro Boron,Ferro Manganese Extra Low Carbon,Ferro Manganese Powder Low Carbon,Ferro Manganese Medium Carbon,Ferro Manganese High Carbon,Ferro Silico Zirconium,Ferro Silico Calcium,Ferro Silico Manganese,Ferro Silico Manganese Low Carbon,Ferro Phosphorous,Ferro Silico Chrome,Ferro Aluminium,Iron ore, Coke/Coal, Fluxes (limestone/dolomite), Ferro‑alloys (Fe‑Si/Fe‑Mn etc.),Ferrochrome (HC/LC), Ferromanganese (HC/MC/LC), Ferrosilicon (75%/90%), Ferronickel, Ferrochromium, Ferromolybdenum, Ferrovanadium, Ferrotitanium, Ferrotungsten, Submerged Arc Furnace (SAF), Electric Arc Furnace (EAF), Ladle Refining, Alloy Inoculation, Ferroalloy Ingot",
+    "category": "Manufacturing",
+    "process": "Charge mix preparation, reductant dosing, carbothermic alloy reduction, aluminothermic reduction, molten alloy tapping, ladle alloy treatment, ingot breaking, alloy size grading",
+    "row_order": 7
+  },
+  {
+    "sno": "8",
+    "occupancy": "Engineering Workshop - Manufacturing of Diamonds",
+    "iib_code": "2228",
+    "sub_bifurcation": "Engineering Workshop - Manufacturing of Diamonds",
+    "guidewords": "Chemical Vapor deposition, diamonds, Large pressess,Graphite/Carbon sources, Metal catalysts,Industrial/synthetic diamonds, Diamond tools,Natural Diamond, Synthetic Diamond, Lab-Grown Diamond, CVD Diamond, HPHT Diamond, Diamond Cutting, Diamond Polishing, Diamond Grading, Diamond Sorting, Diamond Setting, Polished Diamond, Rough Diamond, Diamond Jewelry, Diamond Tools,Graphite/Carbon sources,Metal catalysts,Industrial/synthetic diamonds",
+    "category": "Manufacturing",
+    "process": "HPHT synthesis, CVD crystal growth, laser sawing, girdle bruting, facet blocking, crown faceting, pavilion faceting, calibrated sizing",
+    "row_order": 8
+  },
+  {
+    "sno": "9",
+    "occupancy": "Storage of Non-hazardous goods subject to warranty that hazardous goods of Category I, II, III, Coir waste, Coir fibre and Caddies are not stored therein. (Materials stored in Godowns & Silos)",
+    "iib_code": "4001",
+    "sub_bifurcation": "Storage of Non-Hazardous Goods (closed)",
+    "guidewords": "Storage of grains such as wheat & pulses , rice,  materials which are combustible like water, cement, metals items, Building Concrete  Materials such as cement,sand and bricks etc , Granite, Marbles, stones and ceramic tiles, sanitary hardwares and materials which don’t burn or not combustible in nature,Packaged food grains; Cement bags; Fertiliser bags; Textile rolls; Metal goods; Ceramic tiles; Pallets; Warehouse racks; Stored non-hazardous inventory; Palletized dry goods; Dispatch-ready non-hazardous stock; Silo/godown stored materials",
+    "category": "Storage/Warehouse",
+    "process": "Silo intake, pneumatic conveying, bulk filling, bag stacking, pallet racking, warehouse stock rotation",
+    "row_order": 9
+  },
+  {
+    "sno": "10",
+    "occupancy": "Storage of Non-hazardous goods subject to warranty that hazardous goods of Category I, II, III, Coir waste, Coir fibre and Caddies are not stored therein. (Materials stored in Open)",
+    "iib_code": "4012",
+    "sub_bifurcation": "Storage of Non-Hazardous Goods (Open)",
+    "guidewords": "Storage of grains such as wheat & pulses etc, rice, materials which are combustible like water, cement, metals items, Building Concrete  Materials such as cement,sand and bricks etc , Granite, Marbles, stones and ceramic tiles, sanitary hardwares and materials which don’t burn or not combustible in nature,Construction steel; Stone aggregates; Sand; Bricks; Marble/granite slabs; Shipping containers; Tarpaulins; Outdoor pallets; Open-yard non-hazardous inventory; Stacked construction materials; Outdoor stored goods; Dispatch-ready open storage stock",
+    "category": "Storage/Warehouse",
+    "process": "Open-yard stacking, dunnage stacking, ground stack formation, tarpaulin covering, yard block formation, crane yard handling",
+    "row_order": 10
+  },
+  {
+    "sno": "11",
+    "occupancy": "Storage of Category I hazardous Goods subject to warranty that goods listed in Category II, III, Coir waste, Coir fibre and Caddies are not stored therein. (Materials stored in Godowns & Silos)",
+    "iib_code": "4002",
+    "sub_bifurcation": "Storage of Category I hazardous Goods (closed)",
+    "guidewords": "FMCG products,Medicines,Paddy,Acetone, Acids(exceptstearicAcid), rubber and plastic materials, wooden products and furniture except firewood\tAmylAcetate,\tAniline,\tBagasse,\tBambooStocks,\tBetelNuts,\tBeediLeaves&Beedies,\tBitumen,\tBlackPepper,\tCarbitol,\tCardamom,\tCastorOil,\tCausticSoda,\tCelluloidTubes,\tChillies,\tChromeyellow&BronzeBlue,\t\"CleanCotton(Looseand/orinbales\nIncludingcleanCottonWaste),\"\tCoconutOil,\tCopra,CopraSeed,CopraMeal,\tCottonSeed,\tCrysylicAcid,\tDieselOil,EngineOilandGrease,\tDryCoconuts,\tDryGinger,\tEthylGlycol,\tFilmLacquer,\tFilms(SafetyandNon-safety),\tFireworksofallkindsand/orcolourmatches,\tGrainsand/orSeeds,\tGroundnutOil,\tGroundnut(Shelled),\tHides,\tIxtle,\tJaggeryinbagsand/orloose,\tJute–twine,\tJuteinbalesand/orloose,\tKappas(unginnedcotton),\tKeroseneoil,\tLampBlack,\tLanoline,\tLardOil(Pure),\tLinseed,\tMahulLeaves,\tMahuvaflowers,\tMatches,\tMetalTurnings,\tMethanolindrums,\tMolasses,\t\"MustardOil(Black),Mustardseed\nAndotheroilseeds,\"\tNapthanicAcid,\tNeatfoodoil,\tNitrobenzol(Nitrobenzene), storage of tyres,\tNitroCellulose(indrumsorbarrels),\tOleicAcid,\tOliveOil(Pure),\tPalmOil,\tPetrol,\tPetroleumProdutcs,\tPhenol,\tPlasticGoods,\tPowderedeggs,\tPowderedMilk,\tPolysizer(SizingMaterial),\t\"Rangolite(SodiumFormaldehyde\nSulphoxylate),\"\tSawDust,\tScrapFilm(Nitrate),\tScrapLeather,\tSisal,\tSnuff,\tSpentearthwithorwithoutcarbon,\tSpices,\tSpirits,\tStapleFibre,\tSugar,\tSulphur,\tTallow,\tTobacco-Looseand/orinbags,\tTapiocachips,\tTurpentine,\tTurmeric,\tWallboard,\tWoodpulp,\tWool(excludingwoolwaste),\tXylene.,FMCG stock; Medicines; Paddy; Acetone; Rubber/plastic goods; Wooden furniture; Flammable liquids; Hazard labels; Safety drums; Stored Category I hazardous inventory; Segregated hazardous stock; Packed flammable goods; Dispatch-ready Category I goods",
+    "category": "Storage/Warehouse",
+    "process": "Indoor drum warehousing, bunded bay storage, controlled decanting, transfer bonding, flameproof handling, spill tray positioning",
+    "row_order": 11
+  },
+  {
+    "sno": "12",
+    "occupancy": "Storage of Category I hazardous Goods subject to warranty that goods listed in Category II, III, Coir waste, Coir fibre and Caddies are not stored therein.(Materials stored in Open)",
+    "iib_code": "4013",
+    "sub_bifurcation": "Storage of Category I hazardous Goods (Open)",
+    "guidewords": "FMCG products,Medicines,Paddy, Acetone,\tAcids(exceptstearicAcid), rubber and plastic materials,\tAmylAcetate,\tAniline,\tBagasse,\tBambooStocks,\tBetelNuts,\tBeediLeaves&Beedies,\tBitumen,\tBlackPepper,\tCarbitol,\tCardamom,\tCastorOil,\tCausticSoda,\tCelluloidTubes,\tChillies,\tChromeyellow&BronzeBlue,\t\"CleanCotton(Looseand/orinbales\nIncludingcleanCottonWaste),\"\tCoconutOil,\tCopra,CopraSeed,CopraMeal,\tCottonSeed,\tCrysylicAcid,\tDieselOil,EngineOilandGrease,\tDryCoconuts,\tDryGinger,\tEthylGlycol,\tFilmLacquer,\tFilms(SafetyandNon-safety),\tFireworksofallkindsand/orcolourmatches,\tGrainsand/orSeeds,\tGroundnutOil,\tGroundnut(Shelled),\tHides,\tIxtle,\tJaggeryinbagsand/orloose,\tJute–twine,\tJuteinbalesand/orloose,\tKappas(unginnedcotton),\tKeroseneoil,\tLampBlack,\tLanoline,\tLardOil(Pure),\tLinseed, storage of tyres,\tMahulLeaves,\tMahuvaflowers,\tMatches,\tMetalTurnings,\tMethanolindrums,\tMolasses,\t\"MustardOil(Black),Mustardseed\nAndotheroilseeds,\"\tNapthanicAcid,\tNeatfoodoil,\tNitrobenzol(Nitrobenzene),\tNitroCellulose(indrumsorbarrels),\tOleicAcid,\tOliveOil(Pure),\tPalmOil,\tPetrol,\tPetroleumProdutcs,\tPhenol,\tPlasticGoods,\tPowderedeggs,\tPowderedMilk,\tPolysizer(SizingMaterial),\t\"Rangolite(SodiumFormaldehyde\nSulphoxylate),\"\tSawDust,\tScrapFilm(Nitrate),\tScrapLeather,\tSisal,\tSnuff,\tSpentearthwithorwithoutcarbon,\tSpices,\tSpirits,\tStapleFibre,\tSugar,\tSulphur,\tTallow,\tTobacco-Looseand/orinbags,\tTapiocachips,\tTurpentine,\tTurmeric,\tWallboard,\tWoodpulp,\tWool(excludingwoolwaste),\tXylene.,Petrol/diesel drums; LPG cylinders; Acetylene/oxygen cylinders; Rubber/plastic goods; Hazardous pallets; Bunding material; Safety cages; Open-stored Category I hazardous goods; Bunded flammable stock; Cylinder storage inventory; Dispatch-ready hazardous goods",
+    "category": "Storage/Warehouse",
+    "process": "Outdoor drum stacking, cylinder cage stacking, bunded yard placement, tanker unloading, outdoor transfer bonding, fire-break stack spacing",
+    "row_order": 12
+  },
+  {
+    "sno": "13",
+    "occupancy": "Storage of hazardous Goods listed in Category II subject to warranty that goods listed in Category III, Coir waste, Coir fibre and Caddies are not stored therein. (Materials stored in Godowns & Silos)",
+    "iib_code": "4003",
+    "sub_bifurcation": "Storage of CAT II Hazardous goods (Closed)",
+    "guidewords": "Bone Oil,Cardboards,Cocoa Bean Shell,Copra Cake,\tCorn Oil (Maize Oil),Cotton Seed Expeller,Cotton Seed de-oiled cake,Cotton Seed oil,\tCraft paper,Expelled Groundnut Cake,\tFeeds –Various,\t\"Fertilizers, Organic or Containing Nitrates and mixture thereof,\"\tFoam Rubber Goods,\tGroundnut (de-oiled Cakes),\tHay and Grass,\tHydrogen Peroxide,\t\"Hydrosulphite or Hydrosulphate of soda or Sodium\nHydrosulphate or Sodium Hydrosulphite,\"\tIron Pyrites,\tKaradi Cake,\tKaradi  (de-oiled Cake),\tKaradi Oil,\tLime, Unflaked (Calcium Oxide),\tLiquid Ammonia,\tLubricants excluding Petroleum Products,\tMaize (Corn) Oil,Manuers except Fish Manure,\tMetal Powders,\tMowra Flowers,Oil Cake-Loose and/or in bags,\tOlive Oil (Impure), wooden products and furniture except fire wood\tPaints containing drying Oil,\tPaint scrapings,\tPine Oil,Red Oik,Rice Bran and Rice Husk,\tRice Konda,\tRice Straw,\tRoofing Relt and Papers,Scrap Rubber and / or Buffing,Soap Powder & Chips,\tSolvent Extraction,\tSoyabean Oil,\tTarpaulin,\tTung Oil.,\tUrea,\tWaste Paper,\tWhale Oil,\tWheat Husk,\tWool Waste and Paper Waste,\tZinc Dust,,Corrosive chemicals; Sulfuric acid; Hydrochloric acid; Caustic soda; Fertiliser bags; Foam rubber goods; Waste paper; Metal powders; Stored Category II hazardous inventory; Packed corrosive goods; Segregated chemical stock; Dispatch-ready Category II goods",
+    "category": "Storage/Warehouse",
+    "process": "Corrosive bay warehousing, oxidizer bay warehousing, chemical drum stacking, bunded chemical bay handling, flameproof transfer operation",
+    "row_order": 13
+  },
+  {
+    "sno": "14",
+    "occupancy": "Storage of hazardous Goods listed in Category II subject to warranty that goods listed in Category III, Coir waste, Coir fibre and Caddies are not stored therein. (Materials stored in Open)",
+    "iib_code": "4014",
+    "sub_bifurcation": "Storage of CAT II Hazardous goods (Open)",
+    "guidewords": "Bone Oil,Cardboards,Cocoa Bean Shell,Copra Cake,\tCorn Oil (Maize Oil),Cotton Seed Expeller,Cotton Seed de-oiled cake,Cotton Seed oil,\tCraft paper,Expelled Groundnut Cake,\tFeeds –Various,\t\"Fertilizers, Organic or Containing Nitrates and mixture thereof,\"\tFoam Rubber Goods,\tGroundnut (de-oiled Cakes),\tHay and Grass,\tHydrogen Peroxide,\t\"Hydrosulphite or Hydrosulphate of soda or Sodium\nHydrosulphate or Sodium Hydrosulphite,\"\tIron Pyrites,\tKaradi Cake,\tKaradi  (de-oiled Cake),\tKaradi Oil,\tLime, Unflaked (Calcium Oxide),\tLiquid Ammonia,\tLubricants excluding Petroleum Products,\tMaize (Corn) Oil,Manuers except Fish Manure,\tMetal Powders,\tMowra Flowers,Oil Cake-Loose and/or in bags,\tOlive Oil (Impure),\tPaints containing drying Oil,\tPaint scrapings,\tPine Oil,Red Oik,Rice Bran and Rice Husk,\tRice Konda,\tRice Straw,\tRoofing Relt and Papers,Scrap Rubber and / or Buffing,Soap Powder & Chips,\tSolvent Extraction,\tSoyabean Oil,\tTarpaulin,\tTung Oil.,\tUrea,\tWaste Paper,\tWhale Oil,\tWheat Husk,\tWool Waste and Paper Waste,\tZinc Dust,,Acid drums; Alkali containers; Oxidizing agents; Fertiliser bags; Metal powders; Secondary containment trays; Chemical pallets; Open-stored Category II hazardous goods; Bunded corrosive stock; Outdoor chemical storage inventory; Dispatch-ready Category II goods",
+    "category": "Storage/Warehouse",
+    "process": "Outdoor chemical stacking, corrosive yard placement, oxidizer yard placement, bunded chemical yard handling, drum loading, container handling",
+    "row_order": 14
+  },
+  {
+    "sno": "15",
+    "occupancy": "Storage of hazardous Goods listed in Category III subject to warranty that Coir waste, Coir fibre and, Caddies are not stored therein. (Materials stored in Godowns & Silos)",
+    "iib_code": "4004",
+    "sub_bifurcation": "Storage of CAT III Hazardous goods (Closed)",
+    "guidewords": "\"Chemicals (Category I, II, III not specified otherwise),\"\tCoaltar,\tColours,Dyes and/or Chemicals,Filter Cloth (Used),Fire Wood,\tGunnies or Bardan,Manhaden Oil,Monomers for Polymerisation,Oily Cotton,Paints and Varnish excluding Synthetic Enamel,Perilla Oil,\tRags,Super Phosphate,\tSynthetic Resins,Sodium Nitrate,Yellow Phosphorus,Stearic Acid,,Synthetic resins; Coaltar; Dyes/colours; Firewood; Gunny bags; Oily rags; Sodium nitrate; Super phosphate; Stored Category III hazardous inventory; Packed combustible/chemical goods; Segregated Category III stock; Dispatch-ready Category III goods",
+    "category": "Storage/Warehouse",
+    "process": "Isolated bay warehousing, monomer bay placement, nitrate bay placement, oily rag containment, explosion-protected handling",
+    "row_order": 15
+  },
+  {
+    "sno": "16",
+    "occupancy": "Storage of hazardous Goods listed in Category III subject to warranty that Coir waste, Coir fibre and, Caddies are not stored therein. (Materials stored in Open)",
+    "iib_code": "4015",
+    "sub_bifurcation": "Storage of CAT III Hazardous goods (Open)",
+    "guidewords": "\"Chemicals (Category I, II, III not specified otherwise),\"\tCoaltar,\tColours,Dyes and/or Chemicals,Filter Cloth (Used),Fire Wood,\tGunnies or Bardan,Manhaden Oil,Monomers for Polymerisation,Oily Cotton,Paints and Varnish excluding Synthetic Enamel,Perilla Oil,\tRags,Super Phosphate,\tSynthetic Resins,Sodium Nitrate,Yellow Phosphorus,Stearic Acid,,Coal stock; Timber logs; Paper bales; Jute bales; Firewood; Dyes/chemicals; Tarpaulins; Outdoor stack supports; Open-stored Category III hazardous goods; Combustible yard inventory; Stacked hazardous stock; Dispatch-ready Category III goods",
+    "category": "Storage/Warehouse",
+    "process": "Isolated yard stacking, combustible yard stacking, fire-break yard layout, nitrate yard isolation, monomer yard isolation",
+    "row_order": 16
+  },
+  {
+    "sno": "17",
+    "occupancy": "Cold Storage Premises",
+    "iib_code": "4007",
+    "sub_bifurcation": "Storage of goods in below ambient temperature and subzero temperature",
+    "guidewords": "Cold storage, Storage of  Fruit/Vegetables/Spices/ Sea Foods/ Milk Products, Potato , Red chillies etc, Use of PUF Panels & Thermocal as insulation materials as construction materials,  Ammonia based refrigration, freon and other refrigrants based refrigration system,Fruits; Vegetables; Spices; Seafood; Meat; Milk products; Ice cream; Refrigerants; PUF insulation panels; Chilled goods; Frozen foods; Preserved dairy/seafood stock; Temperature-controlled inventory",
+    "category": "Storage/Warehouse",
+    "process": "Pre-cooling, blast freezing, vapour-compression chilling, evaporator coil defrosting, humidity conditioning, ripening chamber operation, insulated chamber loading, low-temperature holding, thermal pull-down cycle",
+    "row_order": 17
+  },
+  {
+    "sno": "18",
+    "occupancy": "Shops dealing in hazardous goods",
+    "iib_code": "1024",
+    "sub_bifurcation": "Retail shops",
+    "guidewords": "Shops dealing with paints and any other hazardous materials flammable in natures such as thinner ,wood painting chemicals, woodenfurniture , upholstery furniture, jute bags , medical shops, pesticide ,insecticide and other similar agrochemical shops , Batteries crackers etc.,Paints; Thinners; Pesticides; Insecticides; Batteries; Crackers; Agrochemicals; Aerosol cans; Retail hazardous goods; Packed paints/chemicals; Battery stock; Agrochemical retail inventory",
+    "category": "Other",
+    "process": "Sealed-pack retail dispensing, counter issue control, shelf hazard zoning, expiry-batch rotation, small-pack handling, retail decanting, counter billing, customer return quarantine",
+    "row_order": 18
+  },
+  {
+    "sno": "19",
+    "occupancy": "Shop - (Garment Shops)",
+    "iib_code": "1023",
+    "sub_bifurcation": "Retail Shops",
+    "guidewords": "Shops related to garments only,Readymade garments; Cotton/synthetic clothing; Hangers; Display racks; Packing bags; Mannequins; Retail apparel stock; Displayed garments; Sold clothing items; Garment inventory",
+    "category": "Retail",
+    "process": "Size-wise merchandising, barcode tagging, trial-room handling, folding and bagging, shelf replenishment, counter billing, exchange processing",
+    "row_order": 19
+  },
+  {
+    "sno": "20",
+    "occupancy": "Shops- Excluding Garments",
+    "iib_code": "1023",
+    "sub_bifurcation": "Retail shops",
+    "guidewords": "Shops other than garments, mobiles, electronics ,supermarkets/Grocery stores, salons/spa,General merchandise; Stationery; Hardware items; Books; Toys; Cosmetics; Optical goods; Pharmacy stock; Retail merchandise; Displayed shop stock; Sold consumer goods; General retail inventory",
+    "category": "Retail",
+    "process": "Shelf merchandising, price labelling, barcode scanning, counter billing, product replenishment, customer return handling, point-of-sale checkout",
+    "row_order": 20
+  },
+  {
+    "sno": "21",
+    "occupancy": "Garment Makers, Topee, Hats & the like maker",
+    "iib_code": "2089",
+    "sub_bifurcation": "Garment Makers, Topee, Hats & the like maker",
+    "guidewords": "Fabric and accessories, cutting , stitching, garmets manufacturing, spreader table, Ladies & Gents garments,Fabric; Thread; Buttons; Zippers; Linings; Interlining; Hat blocks; Cap visors; Garments; Topees/caps; Hats; Stitched apparel; Finished headwear",
+    "category": "Other",
+    "process": "Marker planning, lay spreading, panel bundling, overlock seaming, lockstitch sewing, buttonholing, hemming, steam pressing, cap blocking, brim forming",
+    "row_order": 21
+  },
+  {
+    "sno": "22",
+    "occupancy": "Flour Mills",
+    "iib_code": "2083",
+    "sub_bifurcation": "Flour Mills",
+    "guidewords": "Grains used as raw materials, final product is in powdered form called flour, Wheat ,corn and rice flour , Bins, hopper , silos , graders, grinding , milling,Wheat, Additives (improvers), Bags, Flour (atta/maida), Semolina (sooji), Bran",
+    "category": "Manufacturing",
+    "process": "Tempering, roller break reduction, purifier operation, plansifter separation, bran separation, pneumatic conveying, batch blending, automatic weighing, bag filling",
+    "row_order": 22
+  },
+  {
+    "sno": "23",
+    "occupancy": "Condensed Milk Factories, Milk Pasteurising Plants and Dairies",
+    "iib_code": "2059",
+    "sub_bifurcation": "Condensed Milk Factories, Milk Pasteurising Plants and Dairies",
+    "guidewords": "Whole milk, Pastunization, Whey powder, Skim Milk powder, Cream buttermilk, Spray dryer, Butter, Milk pasteurization, when suger is added to milk followed by evaporation,Raw milk, Sugar, Cultures, Stabilizers, Packaging materials, Pasteurised milk, Condensed milk, Butter, Cheese, Yoghurt",
+    "category": "Manufacturing",
+    "process": "Clarification, cream separation, standardisation, homogenisation, HTST heat treatment, vacuum concentration, atomisation drying, culture incubation, aseptic filling, CIP circulation",
+    "row_order": 23
+  },
+  {
+    "sno": "24",
+    "occupancy": "Confectionery Manufacturing Plants/Sugar Candy Manufacturing Plants/Sweet Meat Manufacturing Plants",
+    "iib_code": "2060",
+    "sub_bifurcation": "",
+    "guidewords": "Product like candy, or sweet food made from sugar, chocolate or other similar ingredients, sweets, chocolates and other confectionary items, chweing gum, caramels, toffees , hard candies, jellies, nougats, sugar coated nuts or fruits , khoa based   indian sweets like burfi,Peda, gulabjamun, icecream, halwah , mithai, Namkeen products,Sugar, Glucose syrup, Cocoa, Milk powder, Nuts, Flavours, Colours, Candies, Toffees, Chocolates, Sweets",
+    "category": "Manufacturing",
+    "process": "Syrup boiling, vacuum cooking, fondant beating, starch-mogul depositing, chocolate tempering, enrobing, panning, slab forming, cooling tunnel setting, flow wrapping",
+    "row_order": 24
+  },
+  {
+    "sno": "25",
+    "occupancy": "Capsule Manufacturing",
+    "iib_code": "2030",
+    "sub_bifurcation": "",
+    "guidewords": "Hard gelatin capsules, Soft Gelatin capsules, HPMC (Hydroxypropyl Methylcellulose) based capsules, raw materials used are animal derived gelatin and plant derived HPMC,Gelatin/Cellulose, Water, Colour, Preservatives, Empty hard/soft capsules",
+    "category": "Manufacturing",
+    "process": "Gel mass preparation, dip moulding, pin-bar drying, cap-body trimming, shell joining, rotary die encapsulation, seam sealing, tumble drying, banding, imprinting",
+    "row_order": 25
+  },
+  {
+    "sno": "26",
+    "occupancy": "Chemical Manufacturing (others), Pharmaceuticals, Toiletry products",
+    "iib_code": "2044",
+    "sub_bifurcation": "",
+    "guidewords": "Hard gelatin capsules, Soft Gelatin capsules, HPMC (Hydroxypropyl Methylcellulose) based capsules, raw materials used are animal derived gelatin and plant derived HPMC,Common solvents, Reactants, Excipients, Surfactants, Fragrances, Packaging, Chemical products, Formulations, Toiletries",
+    "category": "Manufacturing",
+    "process": "Reactor charging, batch reaction, pH neutralisation, recovery distillation, crystallisation, centrifugation, vacuum drying, high-shear mixing, homogenisation, granulation, formulation filling",
+    "row_order": 26
+  },
+  {
+    "sno": "27",
+    "occupancy": "Wool cleaning and pressing factories",
+    "iib_code": "2205",
+    "sub_bifurcation": "",
+    "guidewords": "Raw wool, scouring , normal process includes shearing, cleaning/scouring, grading/sorting, carding, spinning, weaving, and finishing, products include refined wool and lanolin\n,Raw wool, Detergents, Water, Scoured wool, Pressed wool bales",
+    "category": "Manufacturing",
+    "process": "Fleece opening, aqueous scouring, squeeze drying, carbonising, grease recovery, fibre conditioning, hydraulic bale pressing, bale strapping",
+    "row_order": 27
+  },
+  {
+    "sno": "28",
+    "occupancy": "Brickworks (including refractories and fire bricks)",
+    "iib_code": "2022",
+    "sub_bifurcation": "",
+    "guidewords": "Manufacturing of bricks, refractory & fire bricks, use of fire bricks in furnaces, kilns in industries like ceramics, mettlurgy, and glassmaking, raw materials used are clay,alumina, and silica and process to manufacture crushing, grinding and calcining, extrusion and pressing.\n,Clay/Shale, Grog, Binders, Fuel, Common bricks, Refractory bricks",
+    "category": "Manufacturing",
+    "process": "Raw batch proportioning, pugmill mixing, de-airing, wire-cut forming, green body setting, tunnel kiln firing, clamp firing, refractory grog preparation, sinter firing",
+    "row_order": 28
+  },
+  {
+    "sno": "29",
+    "occupancy": "Agarbatti Manufacturing",
+    "iib_code": "2004",
+    "sub_bifurcation": "",
+    "guidewords": "Bamboo sticks, charcoal powder, Jigat powder kind of adhesives, wood powders and fragance oils. Process includes mixing of raw material, shaping the mixture on bamboo sticks, drying etc.,Bamboo sticks, Charcoal powder, Jigat powder, Perfume oils, Dyes, Incense sticks (agarbatti), Dhoop sticks",
+    "category": "Manufacturing",
+    "process": "Masala kneading, paste extrusion, stick rolling, fragrance dipping, bundle curing, cone moulding, stick counting, pouch sealing",
+    "row_order": 29
+  },
+  {
+    "sno": "30",
+    "occupancy": "Cashew Nut Factories",
+    "iib_code": "2037",
+    "sub_bifurcation": "",
+    "guidewords": "Raw cashew nuts goes through different process steps of drying, shelling, peeling, grading and packaging.\n,Raw cashew nuts, Steam, Packaging, Cashew kernels, Broken cashew, CNSL (by‑product)",
+    "category": "Manufacturing",
+    "process": "Steam roasting, shell cutting, kernel separation, hot-air conditioning, testa removal, size sorting, colour sorting, vacuum packing",
+    "row_order": 30
+  },
+  {
+    "sno": "31",
+    "occupancy": "Saw Mills (including Timber Merchants premises where sawing is done)",
+    "iib_code": "2169",
+    "sub_bifurcation": "",
+    "guidewords": "Wood Logs are used as raw material, process includes debarking, primary sawing , edging , triming, drying and planing and the finished product is lumber used in furniture manufacturing and byproducts are used pulp and paper industry and other similar industries,Timber logs, Power, Saws, Sawn timber, Planks",
+    "category": "Manufacturing",
+    "process": "Log debarking, headrig breakdown, cant resawing, board edging, cross-cut trimming, kiln seasoning, thickness planing, timber grading",
+    "row_order": 31
+  },
+  {
+    "sno": "32",
+    "occupancy": "Rice Mills",
+    "iib_code": "2161",
+    "sub_bifurcation": "",
+    "guidewords": "Paddy is used as raw materials and rice is the finished goods.,Paddy, Steam (for parboiling), Gunny bags, Rice, Bran, Husk",
+    "category": "Manufacturing",
+    "process": "Pre-cleaning, husk separation, paddy dehusking, paddy separation, whitening, silky polishing, colour sorting, length grading, broken separation",
+    "row_order": 32
+  },
+  {
+    "sno": "33",
+    "occupancy": "Grain/seeds disintegrating/crushing/ Decorticating factories/Dal mills",
+    "iib_code": "2098",
+    "sub_bifurcation": "Dal Mill",
+    "guidewords": "Whole pulses like lentils, chickpeas etc., process of dal mills is to convert the whole grain into splits to make it edible.,Pulses, Power, Dal (splits), Husk",
+    "category": "Manufacturing",
+    "process": "Grain conditioning, impact dehulling, emery splitting, husk aspiration, pulse grading, dhal polishing, sieve classification, gravity separation",
+    "row_order": 33
+  },
+  {
+    "sno": "34",
+    "occupancy": "Engineering workshop rolling mill",
+    "iib_code": "2223",
+    "sub_bifurcation": "",
+    "guidewords": "Hot rolled coils and sheet, wire rods, re-inforcement bars, channles, beams , hot rolling mill and cold rolling mill,Steel billets/slabs, Fuel, Refractories, Lubricants, Rolled steel products (angles/channels/sheets)",
+    "category": "Manufacturing",
+    "process": "Billet reheating, roughing pass rolling, intermediate pass rolling, finishing pass rolling, controlled cooling, straightening, cut-to-length shearing, coil winding",
+    "row_order": 34
+  },
+  {
+    "sno": "35",
+    "occupancy": "Foamed Plastics Manufacturing and / or converting plants",
+    "iib_code": "2084",
+    "sub_bifurcation": "",
+    "guidewords": "expanded polystyrene (EPS) and polyurethane (PUR), insulation for construction (e.g., XPS), and consumer goods such as mattresses, pillows, and pet beds, PUFF panels,Polyols, Isocyanates, Blowing agents, Catalysts, Surfactants, PU foam blocks/sheets, Foam products",
+    "category": "Manufacturing",
+    "process": "Foam block rising, slabstock foaming, bead pre-expansion, steam chest moulding, foam curing, hot-wire cutting, contour cutting, foam lamination",
+    "row_order": 35
+  },
+  {
+    "sno": "36",
+    "occupancy": "Plastic Goods Manufacturing (excluding Foam Plastics)/ I. Using Plastic raw materials having calorific value upto 15,000 btu/lb ",
+    "iib_code": "2148",
+    "sub_bifurcation": "",
+    "guidewords": "PTFE,Polychorotrif,PVC,PVDC,PVDF,Fluroethelene,Phenol,Chlronated polyether,PC,Poly methlymethacrylate,Phenol formaldehyde, Urea and Melamine formaldehyde,PU, Polyester & Silicones,PET, PF,Masterbatches, Additives, Moulded plastic products, Extruded profiles",
+    "category": "Manufacturing",
+    "process": "Injection moulding, extrusion moulding, blow moulding, compression moulding, transfer moulding, thermoforming, calendaring, rotational moulding",
+    "row_order": 36
+  },
+  {
+    "sno": "37",
+    "occupancy": "Plastic Goods Manufacturing (excluding Foam Plastics)/ I. Using Plastic raw materials having calorific value above 15,000 btu/lb ",
+    "iib_code": "2216",
+    "sub_bifurcation": "",
+    "guidewords": "PP, PE, LLDPE, HDPE,Polyalphamethylstyrene, Acrylonitrile butadiene-Styrene, Polystyrene, Polybutylene,Plastic resins (PE/PP/PVC/PS/ABS), Masterbatches, Additives, Moulded plastic products, Extruded profiles, PP granules ",
+    "category": "Manufacturing",
+    "process": "Injection moulding, blow moulding, film extrusion, sheet extrusion, profile extrusion, thermoforming, rotational moulding, granule drying",
+    "row_order": 37
+  },
+  {
+    "sno": "38",
+    "occupancy": "Shop - Excluding Garments, Electronics & Mobiles",
+    "iib_code": "1023_4",
+    "sub_bifurcation": "",
+    "guidewords": "Shops other than garments, mobiles, electronics ,Kirana items; Stationery; Hardware goods; Books; Gifts; Toys; Cosmetics; Pharmacy/optical stock; General retail goods; Non-garment/non-electronic merchandise; Display stock; Sold shop items",
+    "category": "Retail",
+    "process": "Shelf replenishment, price labelling, barcode scanning, counter billing, product exchange processing, stock counting, display arrangement",
+    "row_order": 38
+  },
+  {
+    "sno": "39",
+    "occupancy": "Shop - Supermarkets/ grocery stores/ departmental stores",
+    "iib_code": "1023_6",
+    "sub_bifurcation": "",
+    "guidewords": "Supermarkets,grocery stores,departmental stores,Packaged foods; Groceries; Personal care goods; Household supplies; Beverages; Fresh produce; Shelving material; Supermarket inventory; Grocery retail stock; Departmental store goods; Sold consumer products",
+    "category": "Retail",
+    "process": "Planogram shelving, barcode checkout, trolley-based picking, batch price updating, shelf refilling, cold-aisle monitoring, point-of-sale billing",
+    "row_order": 39
+  },
+  {
+    "sno": "40",
+    "occupancy": "Shop - Salons & Spas",
+    "iib_code": "1023_7",
+    "sub_bifurcation": "",
+    "guidewords": "Salon and spa shops,Shampoo; Hair colour; Creams; Oils; Towels; Wax; Facial kits; Spa consumables; Salon services; Spa treatments; Grooming output; Used beauty consumables",
+    "category": "Retail",
+    "process": "Hair cutting, hair colouring, shampooing, facial treatment, waxing, manicure, pedicure, steam therapy, appointment-based service delivery",
+    "row_order": 40
+  },
+  {
+    "sno": "41",
+    "occupancy": "Shop-Mobiles",
+    "iib_code": "1023_3",
+    "sub_bifurcation": "",
+    "guidewords": "Mobile phone shops,Mobile phones; Chargers; Batteries; Screen guards; Phone cases; SIM accessories; Display units; Retail mobile phones; Mobile accessories; Repaired/activated phones; Sold handset inventory",
+    "category": "Retail",
+    "process": "SIM activation, handset configuration, screen guard application, accessory fitting, device demo handling, warranty intake, minor handset servicing",
+    "row_order": 41
+  },
+  {
+    "sno": "42",
+    "occupancy": "Shop-Electronics",
+    "iib_code": "1023_5",
+    "sub_bifurcation": "",
+    "guidewords": "Shps related to Electronic items i.e. home appliances such as refrigerators and washing machines; and a wide range of electrical components and accessories like wires, switches, circuit breakers, and cables, bulbs , TVs etc.,Televisions; Refrigerators; Washing machines; Laptops; Cameras; Electrical accessories; Cables; Switches; Retail electronics; Home appliance stock; Sold electrical/electronic goods; Display inventory",
+    "category": "Retail",
+    "process": "Appliance demonstration, warranty registration, device testing, accessory pairing, box opening verification, installation scheduling, after-sales intake",
+    "row_order": 42
+  },
+  {
+    "sno": "43",
+    "occupancy": "Places of worships",
+    "iib_code": "1002",
+    "sub_bifurcation": "",
+    "guidewords": "Temple, Church, Mosque,Incense; Oil/ghee lamps; Flowers; Offerings; Prayer mats; Wooden/metal fixtures; Cleaning materials; Religious services; Ritual offerings; Worship facility output; Congregation services",
+    "category": "Other",
+    "process": "Ceremonial scheduling, lamp lighting, incense burning, crowd flow management, offering collection, audio announcement operation, facility cleaning cycle",
+    "row_order": 43
+  },
+  {
+    "sno": "44",
+    "occupancy": "Libraries",
+    "iib_code": "1003",
+    "sub_bifurcation": "",
+    "guidewords": "Library,Books; Journals; Newspapers; Magazines; Cataloguing labels; Shelves; RFID/library cards; Library services; Issued books; Reference access; Reading/knowledge service",
+    "category": "Service/Retail",
+    "process": "Accessioning, cataloguing, book issuing, book return processing, shelf classification, barcode/RFID tagging, reference desk handling, periodical indexing",
+    "row_order": 44
+  },
+  {
+    "sno": "45",
+    "occupancy": "Museums",
+    "iib_code": "1004",
+    "sub_bifurcation": "",
+    "guidewords": "Museum,Artifacts; Display cases; Preservation chemicals; Archival boxes; Lighting systems; Labels; Security fixtures; Curated exhibits; Museum displays; Conserved artifacts; Visitor education service",
+    "category": "Other",
+    "process": "Exhibit curation, artifact accessioning, preventive conservation, display mounting, climate monitoring, label preparation, guided viewing control",
+    "row_order": 45
+  },
+  {
+    "sno": "46",
+    "occupancy": "Mess Houses / Clubs",
+    "iib_code": "1009",
+    "sub_bifurcation": "",
+    "guidewords": "Mess Houses / Club,Food grains; Vegetables; Meat/dairy; Beverages; Cleaning agents; Kitchen fuel; Linen; Prepared meals; Club services; Dining output; Member hospitality service",
+    "category": "Service/Retail",
+    "process": "Menu preparation, bulk cooking, buffet service, table service, dishwashing cycle, kitchen mise-en-place, portioning, member billing",
+    "row_order": 46
+  },
+  {
+    "sno": "47",
+    "occupancy": "Marriage Halls",
+    "iib_code": "1010",
+    "sub_bifurcation": "",
+    "guidewords": "Marriage Hall,Decor materials; Furniture; Lighting; Sound equipment; Catering materials; Floral items; Stage fixtures; Hosted wedding events; Banquet services; Decorated event hall; Catering/event output",
+    "category": "Service/Retail",
+    "process": "Banquet layout setup, stage erection, lighting rigging, sound system setup, buffet arrangement, guest seating setup, event turnover cleaning",
+    "row_order": 47
+  },
+  {
+    "sno": "48",
+    "occupancy": "Showrooms and display centres where goods are kept for display and no sales are carried out",
+    "iib_code": "1011",
+    "sub_bifurcation": "",
+    "guidewords": "Showrooms and display centres where goods are kept for display and no sales are carried out,Display goods; Product samples; Stands; Lighting; Signage; Display panels; Demo units; Product displays; Sample exhibition; Demonstration setup; Showroom display service",
+    "category": "Service/Retail",
+    "process": "Visual merchandising, sample positioning, product demonstration, display lighting setup, visitor walkthrough handling, demo unit operation, exhibit rotation",
+    "row_order": 48
+  },
+  {
+    "sno": "49",
+    "occupancy": "Educational and Research Institutes imparting training in various crafts",
+    "iib_code": "1012",
+    "sub_bifurcation": "",
+    "guidewords": "Educational Institute, Research Institute, training Institute,Craft materials; Wood; Clay; Fabric; Metal sheets; Training tools; Workshop consumables; Craft training output; Student projects; Prototype crafts; Educational services",
+    "category": "Other",
+    "process": "Practical workshop instruction, tool demonstration, prototype making, craft practice supervision, material preparation, student project evaluation, skill assessment",
+    "row_order": 49
+  },
+  {
+    "sno": "50",
+    "occupancy": "Lodging/Boarding Houses",
+    "iib_code": "1013",
+    "sub_bifurcation": "",
+    "guidewords": "Lodging, Boarding ,Linen; Mattresses; Toiletries; Cleaning agents; Food supplies; Furniture; Laundry consumables; Accommodation service; Board/lodging output; Room occupancy service; Guest hospitality",
+    "category": "Other",
+    "process": "Room allocation, linen changeover, housekeeping cycle, guest check-in, key control, room service handling, laundry coordination, checkout processing",
+    "row_order": 50
+  },
+  {
+    "sno": "51",
+    "occupancy": "Cycle Shed",
+    "iib_code": "1014",
+    "sub_bifurcation": "",
+    "guidewords": "Cycle Shed,Bicycles; Cycle racks; Locks; Repair tools; Air pump; Lubricants; Shelter roofing; Cycle parking service; Stored bicycles; Basic cycle maintenance output",
+    "category": "Other",
+    "process": "Bicycle parking allocation, token issue, cycle stand arrangement, tyre inflation support, basic chain adjustment, parking fee collection",
+    "row_order": 51
+  },
+  {
+    "sno": "52",
+    "occupancy": "Dish Antenna",
+    "iib_code": "1015",
+    "sub_bifurcation": "",
+    "guidewords": "Dish Antenna,Dish antenna; LNB; Coaxial cable; Mounting bracket; Receiver unit; Connectors; Signal amplifier; Satellite signal reception; TV/data signal feed; Communication service output",
+    "category": "Other",
+    "process": "Signal alignment, dish mounting, cable routing, receiver tuning, LNB positioning, signal strength testing, channel scanning",
+    "row_order": 52
+  },
+  {
+    "sno": "53",
+    "occupancy": "Indoor stadiums, Health Club, Gymnasium and Swimming Pool",
+    "iib_code": "1016",
+    "sub_bifurcation": "",
+    "guidewords": "Indoor stadiums, Health Club, Gymnasium, Swimming Pool,Sports equipment; Gym machines; Pool chemicals; Water; Towels; Mats; Cleaning agents; Sports/recreation services; Fitness output; Treated pool water; Member usage service",
+    "category": "Service/Retail",
+    "process": "Court scheduling, fitness machine operation, pool filtration, water chlorination, lane allocation, equipment sanitisation, member access control",
+    "row_order": 53
+  },
+  {
+    "sno": "54",
+    "occupancy": "Laundries / Dry Cleaning",
+    "iib_code": "1018",
+    "sub_bifurcation": "",
+    "guidewords": "Laundry, Dry Cleaning,Soiled garments; Detergents; Dry-cleaning solvents; Stain removers; Steam; Hangers; Packing covers; Washed garments; Dry-cleaned clothes; Pressed garments; Laundry service output",
+    "category": "Other",
+    "process": "Garment sorting, stain spotting, solvent cleaning, wet washing, hydro extraction, tumble drying, steam ironing, garment folding",
+    "row_order": 54
+  },
+  {
+    "sno": "55",
+    "occupancy": "Battery Charging Service Stations",
+    "iib_code": "1019",
+    "sub_bifurcation": "",
+    "guidewords": "Battery Charging Station,Lead-acid batteries; Lithium batteries; Electricity; Battery water; Charging cables; Acid handling consumables; Charged batteries; Battery charging service; Tested/maintained batteries",
+    "category": "Other",
+    "process": "Battery terminal cleaning, electrolyte topping, charging cycle control, load testing, voltage checking, hydrometer testing, trickle charging",
+    "row_order": 55
+  },
+  {
+    "sno": "56",
+    "occupancy": "Hoarding, Neon signs",
+    "iib_code": "1021",
+    "sub_bifurcation": "",
+    "guidewords": "Hoarding, Neon signs,Flex sheets; Vinyl; Neon tubes; LED modules; Acrylic sheets; Metal frames; Power supplies; Hoardings; Neon signs; LED signboards; Advertising display structures",
+    "category": "Other",
+    "process": "Flex printing, vinyl cutting, acrylic channel bending, tube bending, gas filling, electrode sealing, LED module fixing, frame welding, signage wiring, illumination testing",
+    "row_order": 56
+  },
+  {
+    "sno": "57",
+    "occupancy": "Arms and Ammunition dealers",
+    "iib_code": "1025",
+    "sub_bifurcation": "",
+    "guidewords": "Arms, Ammunition dealers,Firearms; Ammunition; Gun safes; Cleaning kits; Display racks; Security locks; Retail arms stock; Ammunition inventory; Licensed sales/service output",
+    "category": "Other",
+    "process": "Licensed stock intake, serial number verification, secure rack placement, ammunition lot recording, controlled counter issue, armoury register updating, weapon cleaning intake, secure handover",
+    "row_order": 57
+  },
+  {
+    "sno": "58",
+    "occupancy": "Fuel Station- Petrol / Diesel Kiosks (without CNG)",
+    "iib_code": "1027",
+    "sub_bifurcation": "",
+    "guidewords": "Fuel Station without CNG, Petrol Bunk without CNG,Petrol/MS; Diesel/HSD; Lubricants; Fuel filters; Dispenser spares; Storage tank fittings; Dispensed petrol; Dispensed diesel; Fuel retail service; Lubricant sales",
+    "category": "Other",
+    "process": "Underground tank filling, dip measurement, dispenser calibration, nozzle dispensing, vapour recovery handling, fuel filtration, daily stock reconciliation, tanker unloading",
+    "row_order": 58
+  },
+  {
+    "sno": "59",
+    "occupancy": "Data Processing/Call Centres/Business Process Outsourcing Centres",
+    "iib_code": "1029",
+    "sub_bifurcation": "",
+    "guidewords": "Data Processing,Call Centre,BPO,Computers; Servers; Headsets; Network switches; UPS batteries; Software tools; Office consumables; Data processing service; Customer support calls; BPO service output; Digital records",
+    "category": "Service/Retail",
+    "process": "Call routing, ticket logging, data entry, voice process handling, non-voice process handling, quality monitoring, escalation handling, database updating, workflow queue processing",
+    "row_order": 59
+  },
+  {
+    "sno": "60",
+    "occupancy": "Abrasive Manufacturing",
+    "iib_code": "2001",
+    "sub_bifurcation": "",
+    "guidewords": "Abrasive Manufacturing,Aluminium oxide/Silicon carbide, Resins, Bonding agents, Reinforcements, Grinding wheels, Cutting wheels, Coated abrasives",
+    "category": "Manufacturing",
+    "process": "Grain sizing, bond mixing, wheel moulding, hydraulic pressing, kiln curing, resin curing, balance testing, dressing, coated backing preparation, abrasive belt joining",
+    "row_order": 60
+  },
+  {
+    "sno": "61",
+    "occupancy": "Aerated Water Factories",
+    "iib_code": "2002",
+    "sub_bifurcation": "",
+    "guidewords": "Aerated Water Factories,Treated water, Sugar, Carbon dioxide (CO2), Flavours/Essences, Preservatives, PET preforms/glass bottles, Carbonated soft drinks, Soda water, Flavoured beverages",
+    "category": "Manufacturing",
+    "process": "Water treatment, syrup preparation, carbonation, beverage blending, bottle rinsing, counter-pressure filling, crown corking, PET capping, tunnel pasteurisation, batch coding",
+    "row_order": 61
+  },
+  {
+    "sno": "62",
+    "occupancy": "Aerial Ropeway including trolley stations",
+    "iib_code": "2003",
+    "sub_bifurcation": "",
+    "guidewords": "Aerial Ropeway including trolley stations,Steel ropes; Trolley cabins; Pulleys; Drive motors; Control panels; Lubricants; Tower structures; Passenger/goods ropeway service; Trolley movement output; Ropeway transport service",
+    "category": "Other",
+    "process": "Cable tensioning, sheave alignment, grip attachment, trolley loading, drive station operation, brake testing, haul rope inspection, cabin dispatching, tower pulley maintenance",
+    "row_order": 62
+  },
+  {
+    "sno": "63",
+    "occupancy": "Aircraft Hangers",
+    "iib_code": "2005",
+    "sub_bifurcation": "",
+    "guidewords": "Aircraft Hangers,Aircraft spares; Lubricants; Cleaning agents; Ground support equipment; Tools; Fire protection consumables; Aircraft storage service; Aircraft maintenance support; Hangar facility output",
+    "category": "Other",
+    "process": "Aircraft towing, bay positioning, ground power connection, line maintenance, refuelling support, component replacement, airframe washing, tool control, maintenance log updating",
+    "row_order": 63
+  },
+  {
+    "sno": "64",
+    "occupancy": "Airport Terminal Buildings (including all facilities like Cafes, Shops etc)",
+    "iib_code": "2006",
+    "sub_bifurcation": "",
+    "guidewords": "Airport Terminal Buildings (including all facilities like Cafes, Shops etc),Passenger baggage; Retail/cafe goods; Cleaning consumables; Security equipment; Office supplies; Utility spares; Passenger handling service; Terminal operations; Retail/cafe services; Baggage processing",
+    "category": "Infrastructure/Utilities",
+    "process": "Passenger check-in, baggage screening, baggage sorting, boarding gate handling, security frisking, conveyor belt operation, aerobridge docking, terminal housekeeping, retail concession operation",
+    "row_order": 64
+  },
+  {
+    "sno": "65",
+    "occupancy": "Aluminium/ Magnesium Powder Plants",
+    "iib_code": "2007",
+    "sub_bifurcation": "",
+    "guidewords": "Aluminium Powder Plant, / Magnesium Powder Plant,Aluminium/Magnesium ingots, Milling media, Inert gas, Metal powders (Al/Mg)",
+    "category": "Manufacturing",
+    "process": "Atomisation, inert gas milling, powder classification, sieving, passivation, dedusting, briquette breaking, controlled packing, explosion-vented collection",
+    "row_order": 65
+  },
+  {
+    "sno": "66",
+    "occupancy": "Areca nut and/or Betel nut factories",
+    "iib_code": "2009",
+    "sub_bifurcation": "",
+    "guidewords": "Areca nut factory, Betel nut factory,Raw areca/betel nuts, Seasonings, Lime, Flavours, Processed/split areca nuts, Supari blends",
+    "category": "Manufacturing",
+    "process": "Nut boiling, nut slicing, sun drying, kiln drying, roasting, flavour mixing, pan coating, size grading, pouch packing",
+    "row_order": 66
+  },
+  {
+    "sno": "67",
+    "occupancy": "Asbestos Steam Packing and lagging manufacturing",
+    "iib_code": "2010",
+    "sub_bifurcation": "",
+    "guidewords": "Asbestos Steam Packing and lagging manufacturing,Asbestos fibre/substitute fibres, Binders, Rubber compounds, Fabrics, Gaskets, Steam packing, Lagging materials",
+    "category": "Manufacturing",
+    "process": "Fibre opening, yarn twisting, braid forming, binder impregnation, compression moulding, gasket cutting, rope packing, curing, roll slitting",
+    "row_order": 67
+  },
+  {
+    "sno": "68",
+    "occupancy": "Atta and Cereal Grinding (excluding Dal Mills)",
+    "iib_code": "2011",
+    "sub_bifurcation": "",
+    "guidewords": "Atta Grinding,Cereal Grinding,Wheat/other cereals, Improvers, Packaging materials, Atta (whole wheat flour), Maida, Sooji/Semolina, Bran",
+    "category": "Manufacturing",
+    "process": "Grain cleaning, tempering, roller milling, break reduction, plansifter separation, purifier operation, bran separation, flour blending, bag filling",
+    "row_order": 68
+  },
+  {
+    "sno": "69",
+    "occupancy": "Audio/Video Cassette Manufacturing",
+    "iib_code": "2012",
+    "sub_bifurcation": "",
+    "guidewords": "Audio Cassette Manufacturing, Video Cassette Manufacturing,Plastic granules (PS/ABS), Magnetic tape, Screws, Labels, Ink, Audio cassettes, Video cassettes (VHS)",
+    "category": "Manufacturing",
+    "process": "Shell injection moulding, magnetic tape slitting, tape winding, leader tape splicing, hub loading, screw assembly, label application, playback testing",
+    "row_order": 69
+  },
+  {
+    "sno": "70",
+    "occupancy": "Automobile Manufacturing",
+    "iib_code": "2013",
+    "sub_bifurcation": "",
+    "guidewords": "Automobile Manufacturing,Steel sheets, Aluminium, Plastics (PP/ABS/PE), Glass, Rubber, Electronics, Paints, Passenger vehicles, Commercial vehicles, Chassis assemblies",
+    "category": "Manufacturing",
+    "process": "Press shop stamping, body-in-white welding, robotic spot welding, phosphating, electrocoat dipping, paint baking, engine assembly, chassis marriage, final line testing",
+    "row_order": 70
+  },
+  {
+    "sno": "71",
+    "occupancy": "Basket Weavers and Cane Furniture Makers",
+    "iib_code": "2015",
+    "sub_bifurcation": "",
+    "guidewords": "Basket Weaver, Cane Furniture Maker,Bamboo; Cane; Rattan; Binding twine; Adhesives; Varnish/polish; Nails/screws; Baskets; Cane chairs; Cane furniture; Wicker products; Handwoven articles",
+    "category": "Other",
+    "process": "Cane splitting, strip soaking, frame bending, hand weaving, lashing, joint binding, seat weaving, surface sanding, varnish application",
+    "row_order": 71
+  },
+  {
+    "sno": "72",
+    "occupancy": "Beedi Factories",
+    "iib_code": "2017",
+    "sub_bifurcation": "",
+    "guidewords": "Beedi Factory,Tendu leaves, Tobacco, Thread, Beedis",
+    "category": "Manufacturing",
+    "process": "Leaf moistening, tobacco filling, hand rolling, thread tying, bundle drying, batch counting, label wrapping, carton packing",
+    "row_order": 72
+  },
+  {
+    "sno": "73",
+    "occupancy": "Biscuit Factories",
+    "iib_code": "2018",
+    "sub_bifurcation": "",
+    "guidewords": "Biscuit Factory,Wheat flour, Sugar, Fats (vanaspati/butter), Leavening agents, Flavours, Emulsifiers, Biscuits, Cookies, Crackers",
+    "category": "Manufacturing",
+    "process": "Dough mixing, rotary moulding, sheet lamination, wire-cut depositing, tunnel oven baking, oil spraying, cream sandwiching, cooling conveyor transfer, flow wrapping",
+    "row_order": 73
+  },
+  {
+    "sno": "74",
+    "occupancy": "Bituminised Paper and / or Hessian Cloth Manufacturing including Tar Felt Manufacturing",
+    "iib_code": "2019",
+    "sub_bifurcation": "",
+    "guidewords": "Bituminised Paper Manufacturing, Hessian Cloth Manufacturing, Tar Felt Manufacturing,Kraft paper, Hessian cloth, Bitumen, Polymers, Mineral fillers, Bituminised paper, Tar felt rolls, Waterproofing membranes",
+    "category": "Manufacturing",
+    "process": "Saturation coating, bitumen impregnation, hot dipping, mineral surfacing, calendaring, cooling drum setting, roll winding, edge trimming",
+    "row_order": 74
+  },
+  {
+    "sno": "75",
+    "occupancy": "Book Binders, Envelope and Paper Bag Manufacturing",
+    "iib_code": "2020",
+    "sub_bifurcation": "",
+    "guidewords": "Book Binders, Envelope, Paper Bag Manufacturing,Paper/Board, Adhesives, Thread, Inks, Bound books, Envelopes, Paper bags",
+    "category": "Manufacturing",
+    "process": "Sheet folding, gathering, section sewing, spine gluing, case making, envelope die cutting, side pasting, bottom folding, handle fixing",
+    "row_order": 75
+  },
+  {
+    "sno": "76",
+    "occupancy": "Bridges - Concrete/Steel",
+    "iib_code": "2023",
+    "sub_bifurcation": "",
+    "guidewords": "Concrete Bridge, Steel Bridge,Cement; Sand; Aggregates; Reinforcement steel; Structural steel girders; Bearings; Expansion joints; Admixtures; Concrete bridge deck; Steel bridge spans; Piers; Abutments; Girder assemblies; Completed bridge structure",
+    "category": "Infrastructure/Utilities",
+    "process": "Pile driving, rebar cage fixing, formwork erection, concrete pouring, girder launching, deck slab casting, post-tensioning, bearing installation, expansion joint fixing",
+    "row_order": 76
+  },
+  {
+    "sno": "77",
+    "occupancy": "Bridges-Wooden",
+    "iib_code": "2024",
+    "sub_bifurcation": "",
+    "guidewords": "Wooden Bridge,Timber logs; Treated wood beams; Wooden planks; Bolts; Nails; Preservatives; Bitumen coating; Wooden bridge deck; Timber trusses; Handrails; Footbridge/vehicular wooden bridge",
+    "category": "Infrastructure/Utilities",
+    "process": "Timber member seasoning, preservative pressure treatment, joinery cutting, truss framing, deck plank fixing, bolted connection assembly, pile driving, load-bearing span erection",
+    "row_order": 77
+  },
+  {
+    "sno": "78",
+    "occupancy": "Building In course of construction",
+    "iib_code": "2025",
+    "sub_bifurcation": "",
+    "guidewords": "Building In course of construction,Cement; Sand; Aggregates; Reinforcement steel; Bricks/blocks; Formwork; Scaffolding; Electrical/plumbing materials; RCC frame; Masonry structure; Partly/fully constructed building; Building shell",
+    "category": "Infrastructure/Utilities",
+    "process": "Site excavation, foundation casting, rebar tying, formwork erection, concrete pouring, masonry laying, slab casting, curing cycle, scaffold erection, service conduit embedding",
+    "row_order": 78
+  },
+  {
+    "sno": "79",
+    "occupancy": "Camphor Manufacturing",
+    "iib_code": "2027",
+    "sub_bifurcation": "",
+    "guidewords": "Camphor Manufacturing,Alpha‑pinene, Turpentine oil, Catalysts, Camphor tablets, Camphor oil",
+    "category": "Manufacturing",
+    "process": "Catalytic isomerisation, ester hydrolysis, fractional distillation, crystallisation, centrifuge separation, sublimation, tablet compression, vapour recovery",
+    "row_order": 79
+  },
+  {
+    "sno": "80",
+    "occupancy": "Candle Works",
+    "iib_code": "2028",
+    "sub_bifurcation": "",
+    "guidewords": "Candle Works,Paraffin wax, Stearic acid, Wicks, Dyes, Fragrances, Candles, Decorative candles",
+    "category": "Manufacturing",
+    "process": "Wax melting, wick centering, mould pouring, dip coating, cooling solidification, demoulding, surface finishing, batch packing",
+    "row_order": 80
+  },
+  {
+    "sno": "81",
+    "occupancy": "Canning Factories",
+    "iib_code": "2029",
+    "sub_bifurcation": "",
+    "guidewords": "Canning Factory,Fruits/Vegetables/Meats, Brine/Syrup, Cans, Retort pouches, Canned fruits/vegetables, Canned meats, Ready-to-eat foods",
+    "category": "Manufacturing",
+    "process": "Raw product blanching, brine filling, can seaming, retort sterilisation, vacuum sealing, cooling tunnel operation, leak testing",
+    "row_order": 81
+  },
+  {
+    "sno": "82",
+    "occupancy": "Carbon paper / Typewriter Ribbon Manufacturing",
+    "iib_code": "2031",
+    "sub_bifurcation": "",
+    "guidewords": "Carbon paper Manufacturing, Ribbon Manufacturing,Tissue/base paper, Waxes, Dyes, Oils, Inks, Carbon paper, Typewriter ribbons",
+    "category": "Manufacturing",
+    "process": "Base web coating, wax-carbon dispersion mixing, ink impregnation, hot calendaring, ribbon slitting, spool winding, carbon transfer testing",
+    "row_order": 82
+  },
+  {
+    "sno": "83",
+    "occupancy": "Cardamom Factories",
+    "iib_code": "2032",
+    "sub_bifurcation": "",
+    "guidewords": "Cardamom Factory,Raw cardamom pods, Drying fuel, Packaging, Graded dried cardamom, Cardamom powder",
+    "category": "Manufacturing",
+    "process": "Pod curing, hot-air drying, capsule polishing, size grading, colour sorting, manual picking, spice grinding, moisture conditioning",
+    "row_order": 83
+  },
+  {
+    "sno": "84",
+    "occupancy": "Cardboard Box Manufacturing",
+    "iib_code": "2033",
+    "sub_bifurcation": "",
+    "guidewords": "Cardboard Box Manufacturing,Kraft paper, Corrugated board, Adhesives, Inks, Corrugated boxes, Cartons, Die‑cut packaging",
+    "category": "Manufacturing",
+    "process": "Corrugation, flute forming, liner pasting, board drying, rotary slotting, die cutting, flexographic printing, flap folding, stitching, glue jointing",
+    "row_order": 84
+  },
+  {
+    "sno": "85",
+    "occupancy": "Carpet and Drugget Manufacturing (Cotton/jute/wool)",
+    "iib_code": "2035",
+    "sub_bifurcation": "",
+    "guidewords": "Cotton Carpet Manufacturing,Jute Carpet Manufacturing,Wool Carpet Manufacturing, Cotton Drugget Manufacturing, Jute Drugget Manufacturing, Wool Drugget Manufacturing,Yarn, Dyes, Backing, Carpets, Rugs",
+    "category": "Manufacturing",
+    "process": "Yarn warping, loom weaving, tufting, backing application, pile shearing, edge binding, washing, drying, calendaring",
+    "row_order": 85
+  },
+  {
+    "sno": "86",
+    "occupancy": "Carpet and Drugget Manufacturing (Others)",
+    "iib_code": "2036",
+    "sub_bifurcation": "",
+    "guidewords": "Carpet Manufacturing,Drugget Manufacturing ,Yarn, Dyes, Backing, Carpets, Rugs",
+    "category": "Manufacturing",
+    "process": "Synthetic yarn tufting, needle punching, latex backing, heat setting, pile trimming, edge overlocking, embossing, roll finishing",
+    "row_order": 86
+  },
+  {
+    "sno": "87",
+    "occupancy": "Celluloid Goods Manufacturing",
+    "iib_code": "2039",
+    "sub_bifurcation": "",
+    "guidewords": "Celluloid Goods Manufacturing,Celluloid sheets/granules, Solvents, Dyes, Combs, Toys, Spectacle frames",
+    "category": "Manufacturing",
+    "process": "Sheet softening, compression shaping, die punching, thermoforming, solvent cementing, edge buffing, surface polishing, controlled drying",
+    "row_order": 87
+  },
+  {
+    "sno": "88",
+    "occupancy": "Cement / asbestos/concrete products Manufacturing",
+    "iib_code": "2040",
+    "sub_bifurcation": "",
+    "guidewords": "Cement product Manufacturing, asbestos product Manufacturing, concrete product Manufacturing,Cement, Sand, Aggregates, Asbestos fibre/Alternatives, Admixtures, Pipes, Sheets, Blocks, Precast components",
+    "category": "Manufacturing",
+    "process": "Slurry mixing, fibre dispersion, mould casting, vibration compaction, hydraulic pressing, autoclave curing, demoulding, edge trimming",
+    "row_order": 88
+  },
+  {
+    "sno": "89",
+    "occupancy": "Chemical Manufacturing (Using materials with Flash Point below 32 degree C), Bulk Drug Manufacturing",
+    "iib_code": "2043",
+    "sub_bifurcation": "",
+    "guidewords": "Chemical Manufacturing Using materials with Flash Point below 32 degree C, Bulk Drug Manufacturing,Low‑flash solvents (acetone, hexane, toluene), Reactants, Catalysts, Acids/alkalis, Nitrogen, Chemical intermediates, Active pharmaceutical ingredients (APIs)",
+    "category": "Manufacturing",
+    "process": "Solvent charging, closed-vessel reaction, reflux operation, solvent recovery, crystallisation, centrifugation, vacuum drying, nitrogen blanketing, API milling",
+    "row_order": 89
+  },
+  {
+    "sno": "90",
+    "occupancy": "Cigarette Filter Manufacturing (Using Solvents with Flash Point below 32 degree C)",
+    "iib_code": "2046",
+    "sub_bifurcation": "",
+    "guidewords": "Cigarette Filter Manufacturing Using Solvents with Flash Point below 32 degree C,Cellulose acetate tow, Acetone (low FP), Triacetin, Wrap paper, Filter rods/plugs",
+    "category": "Manufacturing",
+    "process": "Tow opening, plasticizer application, solvent bonding, rod forming, plug wrapping, rod cutting, tip ventilation perforation, filter conditioning",
+    "row_order": 90
+  },
+  {
+    "sno": "91",
+    "occupancy": "Cigarette Filter Manufacturing (Others)",
+    "iib_code": "2047",
+    "sub_bifurcation": "",
+    "guidewords": "Cigarette Filter Manufacturing (Others),Cellulose acetate tow, Plasticizer, Wrap paper, Filter rods/plugs",
+    "category": "Manufacturing",
+    "process": "Tow blooming, plasticizer spraying, plug forming, paper wrapping, rod curing, precision cutting, circumference control, pressure-drop testing",
+    "row_order": 91
+  },
+  {
+    "sno": "92",
+    "occupancy": "Cinematography Film Editing, Laboratory and Sound recording rooms where Film processing is carried out",
+    "iib_code": "2049",
+    "sub_bifurcation": "",
+    "guidewords": "Cinematography Film Editing, Laboratory, Sound recording rooms ,Film reels/negatives; Developers; Fixers; Wash water; Sound tapes; Editing consumables; Solvents; Processed film reels; Edited film prints; Sound tracks; Film negatives/positives",
+    "category": "Other",
+    "process": "Film developing, fixer bath treatment, negative washing, emulsion drying, contact printing, film splicing, optical sound transfer, reel winding",
+    "row_order": 92
+  },
+  {
+    "sno": "93",
+    "occupancy": "Cinematography Film Editing, Laboratory and Sound recording rooms without Film processing",
+    "iib_code": "2050",
+    "sub_bifurcation": "",
+    "guidewords": "Cinematography Film Editing, Laboratory, Sound recording rooms ,Digital media; Hard drives; Sound files; Editing software; Acoustic materials; Cables; Studio consumables; Edited video masters; Audio tracks; Final cut files; Dubbed/recorded content",
+    "category": "Other",
+    "process": "Digital ingest, timeline editing, audio dubbing, colour correction, sound mixing, subtitle syncing, master rendering, archival backup",
+    "row_order": 93
+  },
+  {
+    "sno": "94",
+    "occupancy": "Cinema Theatres (For single screen)",
+    "iib_code": "2051",
+    "sub_bifurcation": "",
+    "guidewords": "Single Screen Cinema Theatre ,Film/DCP content; Projector lamps; Sound equipment; Seating; Screen fabric; Concession consumables; Screened movie shows; Ticketed entertainment service; Cinema exhibition output",
+    "category": "Other",
+    "process": "Projection booth operation, screen masking adjustment, sound calibration, show scheduling, ticket scanning, auditorium cleaning cycle, concession counter service",
+    "row_order": 94
+  },
+  {
+    "sno": "95",
+    "occupancy": "Circus, Touring Drama Troupes and Touring Cinema Theatres",
+    "iib_code": "2052",
+    "sub_bifurcation": "",
+    "guidewords": "Circus, Touring Drama Troupes, Touring Cinema Theatres,Canvas tents; Stage props; Lighting equipment; Sound systems; Portable seating; Costumes; Projection equipment; Live performances; Touring drama shows; Mobile cinema screenings; Entertainment events",
+    "category": "Other",
+    "process": "Tent rigging, stage assembly, prop setup, lighting focusing, sound balancing, seating layout, show cue operation, dismantling and packing",
+    "row_order": 95
+  },
+  {
+    "sno": "96",
+    "occupancy": "Coal/Coke/Charcoal ball and briquettes Manufacturing",
+    "iib_code": "2054",
+    "sub_bifurcation": "",
+    "guidewords": "Coal Manufacturing, Coke Manufacturing, Charcoal ball Manufacturing, Charcoal briquettes Manufacturing,Coal/Charcoal fines, Binders (molasses/starch), Lime, Fuel, Coal/charcoal briquettes, Pillow briquettes",
+    "category": "Manufacturing",
+    "process": "Fines drying, binder mixing, briquetting press operation, pillow pressing, curing, carbonisation, screening, bagging",
+    "row_order": 96
+  },
+  {
+    "sno": "97",
+    "occupancy": "Coal Processing Plants",
+    "iib_code": "2055",
+    "sub_bifurcation": "",
+    "guidewords": "Coal Processing Plant,ROM coal, Water, Flocculants, Washed coal, Sized coal, Middlings",
+    "category": "Manufacturing",
+    "process": "Run-of-mine sizing, dense media separation, jig washing, cyclone separation, flotation cleaning, dewatering, thermal drying, stockpile blending",
+    "row_order": 97
+  },
+  {
+    "sno": "98",
+    "occupancy": "Coffee Curing, Roasting / Grinding",
+    "iib_code": "2056",
+    "sub_bifurcation": "",
+    "guidewords": "Coffee Curing, Coffee Roasting, Coffee Grinding,Cured coffee beans; Roasted coffee beans; Ground coffee; Coffee powder; Packed coffee; Coffee husk/chaff",
+    "category": "Other",
+    "process": "Bean hulling, parchment removal, size grading, roasting, cooling, degassing, burr grinding, aroma-preserving packing",
+    "row_order": 98
+  },
+  {
+    "sno": "99",
+    "occupancy": "Coir Factories",
+    "iib_code": "2057",
+    "sub_bifurcation": "",
+    "guidewords": "Coir Factory,Coconut husk fibre, Twines, Dyes, Coir yarn, Mats, Ropes",
+    "category": "Manufacturing",
+    "process": "Husk retting, fibre extraction, beating, fibre spinning, yarn twisting, mat weaving, rope laying, latex backing",
+    "row_order": 99
+  },
+  {
+    "sno": "100",
+    "occupancy": "Collieries - underground Machinery and pit head gear and Dragline Machine used in Collieries",
+    "iib_code": "2058",
+    "sub_bifurcation": "",
+    "guidewords": "Collieries - underground Machinery and pit head gear and Dragline Machine used in Collieries,Steel structures; Dragline buckets; Wire ropes; Conveyor belts; Hydraulic oil; Mining spares; Electrical cables; Coal handling equipment operation; Excavated coal; Mine hoisting/dragline output",
+    "category": "Other",
+    "process": "Underground cutting, roof bolting, haulage operation, shaft hoisting, dragline stripping, overburden removal, conveyor loading, pithead screening",
+    "row_order": 100
+  },
+  {
+    "sno": "101",
+    "occupancy": "Contractors Plant and Machinery - At one location only",
+    "iib_code": "2061",
+    "sub_bifurcation": "",
+    "guidewords": "Contractors Plant and Machinery ,Diesel; Hydraulic oil; Lubricants; Spare parts; Tyres; Steel attachments; Batteries; Construction equipment service; Excavation/earthmoving output; Concrete/roadwork support",
+    "category": "Other",
+    "process": "Equipment mobilisation, hydraulic attachment fitting, earthmoving operation, concrete batching support, lifting operation, preventive maintenance, fuel servicing, breakdown repair",
+    "row_order": 101
+  },
+  {
+    "sno": "102",
+    "occupancy": "Cork Products Manufacturing",
+    "iib_code": "2062",
+    "sub_bifurcation": "",
+    "guidewords": "Cork Product Manufacturing,Cork sheets/granules, Adhesives, Binders, Bottle stoppers, Gaskets, Boards",
+    "category": "Manufacturing",
+    "process": "Bark boiling, plank flattening, granule milling, agglomeration, plug punching, sheet pressing, binder curing, surface sanding",
+    "row_order": 102
+  },
+  {
+    "sno": "103",
+    "occupancy": "Cotton Gin and Press Houses",
+    "iib_code": "2063",
+    "sub_bifurcation": "",
+    "guidewords": "Cotton Gin and Press Houses,Seed cotton/kapas; Bale ties; Gunny/HDPE packing; Lubricants; Cleaning consumables; Cotton lint; Pressed cotton bales; Cotton seed; Cotton waste",
+    "category": "Other",
+    "process": "Seed cotton feeding, lint separation, seed extraction, lint cleaning, pneumatic conveying, bale pressing, bale tying, moisture conditioning",
+    "row_order": 103
+  },
+  {
+    "sno": "104",
+    "occupancy": "Cotton Seed cleaning / Delinting Factory",
+    "iib_code": "2064",
+    "sub_bifurcation": "",
+    "guidewords": "Cotton Seed cleaning, Cotton Delinting Factory,Cotton seeds; Acid/alkali delinting chemicals; Water; Seed treatment chemicals; Bags; Cleaned cotton seeds; Delinted seeds; Cotton linters; Seed hulls",
+    "category": "Other",
+    "process": "Seed scalping, mechanical lint removal, acid delinting, neutralisation washing, seed drying, gravity separation, seed grading, linters recovery",
+    "row_order": 104
+  },
+  {
+    "sno": "105",
+    "occupancy": "Dehydration Factories",
+    "iib_code": "2065",
+    "sub_bifurcation": "",
+    "guidewords": "Dehydration Factory,Fruits/Vegetables, Salt/Sulfiting agents, Packaging films, Dehydrated fruits, Dehydrated vegetables, Powders",
+    "category": "Manufacturing",
+    "process": "Blanching, sulphitation, tray drying, tunnel drying, hot-air dehydration, moisture equalisation, milling into powder, vacuum packing",
+    "row_order": 105
+  },
+  {
+    "sno": "106",
+    "occupancy": "Detergent Manufacturing with Sulphonation Plant",
+    "iib_code": "2066",
+    "sub_bifurcation": "",
+    "guidewords": "Detergent Manufacturing ,LAB, Sulfuric acid/Oleum, Caustic soda, Builders (soda ash/zeolite), Enzymes, Fragrances, LABSA, Detergent bases, Detergent powders/liquids",
+    "category": "Manufacturing",
+    "process": "Sulphonation, acid slurry neutralisation, slurry ageing, spray drying, base powder agglomeration, post-dosing, ribbon blending, granule screening",
+    "row_order": 106
+  },
+  {
+    "sno": "107",
+    "occupancy": "Detergent Manufacturing (Others)",
+    "iib_code": "2067",
+    "sub_bifurcation": "",
+    "guidewords": "Detergent Manufacturing ,Soda ash, Sodium sulfate, Zeolite, Surfactants, Enzymes, Fragrances, Colours, Detergent powder, Liquid detergents, Dishwash liquids",
+    "category": "Manufacturing",
+    "process": "Dry mixing, agglomeration, slurry blending, liquid formulation, perfume dosing, powder screening, tablet compaction, sachet filling",
+    "row_order": 107
+  },
+  {
+    "sno": "108",
+    "occupancy": "Duplicating/stencil paper Manufacturing",
+    "iib_code": "2069",
+    "sub_bifurcation": "",
+    "guidewords": "Duplicating paper Manufacturing,stencil paper Manufacturing,Base tissue, Wax, Oils, Dyes, Duplicating/stencil papers",
+    "category": "Manufacturing",
+    "process": "Wax coating, stencil impregnation, base web saturation, hot calendaring, sheet cutting, roll slitting, perforation, transfer quality checking",
+    "row_order": 108
+  },
+  {
+    "sno": "109",
+    "occupancy": "Electric Generation Stations - Hydro Power stations",
+    "iib_code": "2070",
+    "sub_bifurcation": "",
+    "guidewords": "Hydro Power Plant,Water head/flow; Turbine oil; Transformer oil; Spares; Control system consumables; Electricity; Hydro power; Grid-fed electrical energy",
+    "category": "Infrastructure/Utilities",
+    "process": "Water intake control, penstock flow regulation, turbine rotation, generator excitation, wicket gate operation, draft tube discharge, synchronisation, switchyard evacuation",
+    "row_order": 109
+  },
+  {
+    "sno": "110",
+    "occupancy": "Electric Lamp /T.V. Picture Tube Manufacturing",
+    "iib_code": "2071",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Lamp  Manufacturing, TV  Manufacturing, Picture Tube Manufacturing,Glass tubes/bulbs, Tungsten wire, Phosphors, Gases, Incandescent/CFL/LED lamps, Picture tubes",
+    "category": "Manufacturing",
+    "process": "Glass bulb forming, filament mounting, stem sealing, gas filling, vacuum evacuation, phosphor coating, electron gun assembly, screen sealing, burn-in testing",
+    "row_order": 110
+  },
+  {
+    "sno": "112",
+    "occupancy": "Enamel-ware factories",
+    "iib_code": "2074",
+    "sub_bifurcation": "",
+    "guidewords": "Enamel frits; ground-coat enamel; cover-coat enamel; enamel slip; porcelain enamel powder; steel blanks for enamelling; enamel firing; enamel-coated utensils; enamel mugs; enamel plates; enamel bowls; enamel kettles; enamel basins",
+    "category": "Manufacturing",
+    "process": "Metal blank forming, frit milling, slip preparation, enamel dipping, powder dusting, furnace firing, refiring cycle, edge finishing",
+    "row_order": 111
+  },
+  {
+    "sno": "113",
+    "occupancy": "Exhibitions, Fetes, Mandaps",
+    "iib_code": "2077",
+    "sub_bifurcation": "",
+    "guidewords": "Exhibitions, Fetes, Mandaps,Temporary structures; Fabric panels; Lighting; Sound systems; Decor materials; Stall partitions; Electrical cables; Exhibition stalls; Event setup; Mandap structures; Fete/event services",
+    "category": "Service/Retail",
+    "process": "Stall erection, temporary structure assembly, lighting rigging, stage setup, booth partitioning, crowd route planning, dismantling, event turnover",
+    "row_order": 112
+  },
+  {
+    "sno": "114",
+    "occupancy": "Fertiliser Manufacturing (other than those rateable under Petrochemical Tariff)",
+    "iib_code": "2079",
+    "sub_bifurcation": "",
+    "guidewords": "Fertiliser Manufacturing ,Ammonia, Phosphoric acid, Rock phosphate, Potash, Urea, Micronutrients, DAP, NPK blends, SSP/TSP",
+    "category": "Manufacturing",
+    "process": "Neutralisation reaction, granulation, prilling, rotary drying, nutrient blending, coating drum operation, screening, bagging",
+    "row_order": 113
+  },
+  {
+    "sno": "115",
+    "occupancy": "Filter and wax paper Manufacturing",
+    "iib_code": "2080",
+    "sub_bifurcation": "",
+    "guidewords": "Filter paper Manufacturing, wax paper Manufacturing,Base paper, Resins, Waxes, Additives, Filter paper, Waxed paper",
+    "category": "Manufacturing",
+    "process": "Resin impregnation, wax saturation, web coating, hot calendaring, creping, roll slitting, sheet cutting, porosity control",
+    "row_order": 114
+  },
+  {
+    "sno": "116",
+    "occupancy": "Fireworks Manufacturing",
+    "iib_code": "2081",
+    "sub_bifurcation": "",
+    "guidewords": "Fireworks Manufacturing,Oxidizers (KNO3/KClO3), Aluminium powder, Sulfur, Charcoal, Binders, Firecrackers, Aerial shells, Sparklers",
+    "category": "Manufacturing",
+    "process": "Pyrotechnic composition mixing, star rolling, fuse insertion, shell loading, cracker rolling, pressing, drying, final assembly",
+    "row_order": 115
+  },
+  {
+    "sno": "117",
+    "occupancy": "Flax / Hemp Mills",
+    "iib_code": "2082",
+    "sub_bifurcation": "",
+    "guidewords": "Flax Mill, Hemp Mill,Flax/Hemp fibre, Water, Chemicals (retting/softening), Flax/hemp yarn, Fabrics",
+    "category": "Manufacturing",
+    "process": "Retting, fibre breaking, scutching, hackling, carding, drawing, roving, spinning",
+    "row_order": 116
+  },
+  {
+    "sno": "118",
+    "occupancy": "Foam Rubber Manufacturing",
+    "iib_code": "2085",
+    "sub_bifurcation": "",
+    "guidewords": "Foam Rubber Manufacturing,Natural/SBR latex, Foaming agents, Sulfur, Accelerators, Rubber foam blocks/sheets",
+    "category": "Manufacturing",
+    "process": "Latex compounding, mechanical foaming, mould filling, gelation, steam vulcanisation, foam washing, centrifugal drying, block cutting",
+    "row_order": 117
+  },
+  {
+    "sno": "119",
+    "occupancy": "French Polish Manufacturing",
+    "iib_code": "2086",
+    "sub_bifurcation": "",
+    "guidewords": "French Polish Manufacturing,Shellac, Ethanol, Dyes, Additives, French polish, Wood finishes",
+    "category": "Manufacturing",
+    "process": "Shellac dissolution, alcohol blending, colour tinting, filtration, viscosity adjustment, settling, bottling",
+    "row_order": 118
+  },
+  {
+    "sno": "120",
+    "occupancy": "Fruit and vegetable drying/dehydrating factories",
+    "iib_code": "2087",
+    "sub_bifurcation": "",
+    "guidewords": "Fruit drying, vegetable drying, dehydrating factory,Fruits/Vegetables, Dehydrating aids, Packaging films, Dried fruits, Dehydrated vegetables",
+    "category": "Manufacturing",
+    "process": "Washing, peeling, slicing, blanching, sulphitation, tray drying, tunnel dehydration, moisture conditioning, pouch sealing",
+    "row_order": 119
+  },
+  {
+    "sno": "121",
+    "occupancy": "Fruit products and Condiment Factories (including fruit pulp making)",
+    "iib_code": "2088",
+    "sub_bifurcation": "",
+    "guidewords": "Fruit product Factory and Condiment Factory,Fruits, Sugar, Pectin, Acids (citric/acetic), Spices, Salt, Jams, Jellies, Sauces, Pickles, Fruit pulps",
+    "category": "Manufacturing",
+    "process": "Pulp extraction, steam jacket cooking, vacuum concentration, spice grinding, brine curing, pickle maturation, sauce homogenisation, hot filling",
+    "row_order": 120
+  },
+  {
+    "sno": "122",
+    "occupancy": "Ghee Factories including vegetable Ghee manufacturing",
+    "iib_code": "2090",
+    "sub_bifurcation": "",
+    "guidewords": " Ghee manufacturing,Cream/Butter, Vegetable oils, Hydrogenation catalysts, Salt, Vitamins, Ghee, Vanaspati",
+    "category": "Manufacturing",
+    "process": "Cream separation, butter churning, clarification heating, moisture evaporation, granular crystallisation, hydrogenation, deodorisation, tin filling",
+    "row_order": 121
+  },
+  {
+    "sno": "123",
+    "occupancy": "Glass Fibre Manufacturing",
+    "iib_code": "2091",
+    "sub_bifurcation": "",
+    "guidewords": "Glass Fibre Manufacturing,Silica, Alumina, Limestone, Boric acid, Sizing chemicals, Glass fibre rovings, Chopped strands",
+    "category": "Manufacturing",
+    "process": "Batch melting, bushing drawing, filament attenuation, sizing application, strand gathering, chopping, roving winding, curing",
+    "row_order": 122
+  },
+  {
+    "sno": "124",
+    "occupancy": "Glass wool Manufacturing",
+    "iib_code": "2092",
+    "sub_bifurcation": "",
+    "guidewords": "Glass wool Manufacturing,Silica sand, Soda ash, Limestone, Binders, Glass wool insulation rolls/boards",
+    "category": "Manufacturing",
+    "process": "Furnace melting, fiberisation, binder spraying, mat forming, oven curing, roll compression, edge trimming, density control",
+    "row_order": 123
+  },
+  {
+    "sno": "125",
+    "occupancy": "Gold thread factories / Gilding factories",
+    "iib_code": "2094",
+    "sub_bifurcation": "",
+    "guidewords": "Gold thread factory, Gilding factories,Metallic yarn base, Gold leaf/foil, Adhesives, Zari/metallic threads, Gilded products",
+    "category": "Manufacturing",
+    "process": "Metal foil beating, strip slitting, thread wrapping, wire flattening, surface gilding, adhesive sizing, spool winding",
+    "row_order": 124
+  },
+  {
+    "sno": "126",
+    "occupancy": "Granite Factories using inflammable solvents",
+    "iib_code": "2095",
+    "sub_bifurcation": "",
+    "guidewords": "Granite Factory using inflammable solvents, Marble manufacturing,Granite slabs, Epoxy/Polish, Solvents, Polished granite slabs/tiles",
+    "category": "Manufacturing",
+    "process": "Gang saw cutting, resin filling, solvent-based polishing, epoxy netting, slab curing, edge profiling, buffing, calibrated slab finishing",
+    "row_order": 125
+  },
+  {
+    "sno": "127",
+    "occupancy": "Granite Factories (Others)",
+    "iib_code": "2096",
+    "sub_bifurcation": "",
+    "guidewords": "Granite Factory, Marble manufacturing,Granite blocks/slabs, Water, Abrasives, Cut/polished granite products",
+    "category": "Manufacturing",
+    "process": "Block dressing, gang saw cutting, wire sawing, surface grinding, resin-free polishing, edge chamfering, thickness calibration, slab finishing",
+    "row_order": 126
+  },
+  {
+    "sno": "128",
+    "occupancy": "Graphite electrode Manufacturing",
+    "iib_code": "2097",
+    "sub_bifurcation": "",
+    "guidewords": "Graphite electrode Manufacturing,Petroleum/Needle coke, Coal tar pitch, Energy, Graphite electrodes",
+    "category": "Manufacturing",
+    "process": "Green mix kneading, extrusion forming, baking, pitch impregnation, rebaking, graphitisation, nipple machining, surface turning",
+    "row_order": 127
+  },
+  {
+    "sno": "129",
+    "occupancy": "Grease / Wax Manufacturing",
+    "iib_code": "2099",
+    "sub_bifurcation": "",
+    "guidewords": "Grease Manufacturing, Wax Manufacturing,Base oils, Lithium/Calcium soaps, Additives, Paraffin/Microcrystalline waxes, Lubricating greases, Industrial waxes",
+    "category": "Manufacturing",
+    "process": "Soap thickener reaction, kettle cooking, base blend addition, homogenisation, deaeration, wax melting, flaking, drum filling",
+    "row_order": 128
+  },
+  {
+    "sno": "130",
+    "occupancy": "Green Houses/ Algae/ Spirulina and the like",
+    "iib_code": "2100",
+    "sub_bifurcation": "",
+    "guidewords": "Green Houses, Algae, Spirulina,Polyhouse sheets; Shade nets; Nutrient media; Water; CO2; Culture inoculum; Trays/tanks; Algae biomass; Spirulina powder; Nursery plants; Controlled-environment produce",
+    "category": "Other",
+    "process": "Nutrient dosing, inoculum propagation, controlled aeration, photobioreactor circulation, raceway pond agitation, biomass harvesting, dewatering,",
+    "row_order": 129
+  },
+  {
+    "sno": "131",
+    "occupancy": "Gum/Glue/Gelatine Manufacturing",
+    "iib_code": "2101",
+    "sub_bifurcation": "",
+    "guidewords": "Gum Manufacturing, Glue Manufacturing, Gelatine Manufacturing,Animal bones/hides, Alkali/Acids, Gelatinizers, Preservatives, Gelatine, Glue, Industrial gums",
+    "category": "Manufacturing",
+    "process": "Raw stock liming, acid swelling, collagen extraction, hot water leaching, liquor clarification, vacuum concentration, gel setting, drying belt operation, granulation",
+    "row_order": 130
+  },
+  {
+    "sno": "132",
+    "occupancy": "Gypsum board manufacturer",
+    "iib_code": "2102",
+    "sub_bifurcation": "",
+    "guidewords": "Gypsum board manufacturing,Gypsum; Paper liner; Starch; Foaming agent; Fiberglass additives; Water; Setting accelerator; Gypsum boards; Plasterboards; Wallboards; Ceiling panels",
+    "category": "Other",
+    "process": "Slurry preparation, foam generation, facer lamination, board forming, setting belt operation, knife cutting, kiln drying, edge trimming, board stacking",
+    "row_order": 131
+  },
+  {
+    "sno": "133",
+    "occupancy": "Hosiery, lace, Embroidery/Thread factories",
+    "iib_code": "2103",
+    "sub_bifurcation": "",
+    "guidewords": "Hosiery, lace, Embroidery/Thread factories,Yarn, Elastics, Dyes, Accessories, Hosiery garments, Lace, Threads",
+    "category": "Manufacturing",
+    "process": "Circular knitting, warp knitting, lace knitting, embroidery stitching, cone winding, thread doubling, mercerising, dyeing, heat setting, garment linking",
+    "row_order": 132
+  },
+  {
+    "sno": "134",
+    "occupancy": "Ice candy and Ice cream Manufacturing",
+    "iib_code": "2104",
+    "sub_bifurcation": "",
+    "guidewords": "Ice candy Manufacturing, Ice cream Manufacturing,Milk, Cream, Sugar, Stabilizers, Emulsifiers, Flavours, Fruit pulps, Ice cream, Ice candies, Frozen desserts",
+    "category": "Manufacturing",
+    "process": "Mix pasteurisation, homogenisation, ageing, flavour dosing, continuous freezing, mould filling, stick insertion, hardening tunnel operation, cup filling",
+    "row_order": 133
+  },
+  {
+    "sno": "135",
+    "occupancy": "Ice factories",
+    "iib_code": "2105",
+    "sub_bifurcation": "",
+    "guidewords": "Ice factory,Water, Antiscalants, Packaging bags, Ice blocks, Flake ice",
+    "category": "Manufacturing",
+    "process": "Brine chilling, can filling, block freezing, air agitation, ice harvesting, block defrosting, crushing, flake generation",
+    "row_order": 134
+  },
+  {
+    "sno": "136",
+    "occupancy": "Incandescent Gas mantle Manufacturing",
+    "iib_code": "2106",
+    "sub_bifurcation": "",
+    "guidewords": "Incandescent Gas mantle Manufacturing,Rayon fabric, Zirconium/Thorium salts, Nitrates, Binders, Gas mantles",
+    "category": "Manufacturing",
+    "process": "Fabric knitting, chemical impregnation, nitrate dipping, controlled drying, mantle shaping, pre-burning, ash skeleton formation, strength testing",
+    "row_order": 135
+  },
+  {
+    "sno": "137",
+    "occupancy": "Industrial Diamonds Manufacturing",
+    "iib_code": "2107",
+    "sub_bifurcation": "",
+    "guidewords": "Industrial Diamonds Manufacturing,Graphite, Catalysts, High‑pressure media, Industrial diamonds",
+    "category": "Manufacturing",
+    "process": "High-pressure synthesis, high-temperature growth, catalyst separation, crystal recovery, crushing, micronisation, lapping, grading",
+    "row_order": 136
+  },
+  {
+    "sno": "138",
+    "occupancy": "Industrial Gas Manufacturing",
+    "iib_code": "2108",
+    "sub_bifurcation": "",
+    "guidewords": "Industrial Gas Manufacturing,Atmospheric air, Electricity, Water, Oxygen, Nitrogen, Argon, CO2",
+    "category": "Manufacturing",
+    "process": "Air compression, cryogenic cooling, fractional air separation, liquefaction, vaporisation, cylinder filling, pressure testing, gas purification",
+    "row_order": 137
+  },
+  {
+    "sno": "139",
+    "occupancy": "Ink (excluding printing ink) Manufacturing",
+    "iib_code": "2109",
+    "sub_bifurcation": "",
+    "guidewords": "Ink Manufacturing,Pigments, Resins, Solvents, Additives, Industrial inks, Marker inks",
+    "category": "Manufacturing",
+    "process": "Pigment dispersion, resin dissolution, bead milling, viscosity adjustment, filtration, shade matching, deaeration, cartridge filling",
+    "row_order": 138
+  },
+  {
+    "sno": "140",
+    "occupancy": "Jaggery Manufacturing",
+    "iib_code": "2110",
+    "sub_bifurcation": "",
+    "guidewords": "Jaggery Manufacturing,Sugarcane juice, Clarifying agents, Jaggery blocks, Powdered jaggery",
+    "category": "Manufacturing",
+    "process": "Juice clarification, open pan boiling, scum removal, syrup concentration, strike point testing, mould pouring, cooling, block demoulding",
+    "row_order": 139
+  },
+  {
+    "sno": "141",
+    "occupancy": "Jute Mills",
+    "iib_code": "2111",
+    "sub_bifurcation": "",
+    "guidewords": "Jute Mill,Raw jute fibre, Jute batching oil, Jute yarn, Hessian cloth, Sacking",
+    "category": "Manufacturing",
+    "process": "Softening, batching, carding, drawing, roving, spinning, beaming, loom weaving, calendaring, bale pressing",
+    "row_order": 140
+  },
+  {
+    "sno": "142",
+    "occupancy": "Katha Manufacturing",
+    "iib_code": "2112",
+    "sub_bifurcation": "",
+    "guidewords": "Katha Manufacturing,Khair wood extract, Chemicals, Water, Katha (catechu), Cutch",
+    "category": "Manufacturing",
+    "process": "Heartwood boiling, decoction extraction, liquor concentration, crystallisation, filtration, cake pressing, drying, block cutting",
+    "row_order": 141
+  },
+  {
+    "sno": "143",
+    "occupancy": "Khandsari Sugar Manufacturing",
+    "iib_code": "2113",
+    "sub_bifurcation": "",
+    "guidewords": "Khandsari Sugar Manufacturing,Sugarcane juice, Lime, Clarifying agents, Khandsari sugar, Molasses",
+    "category": "Manufacturing",
+    "process": "Juice clarification, sulphitation, open pan concentration, massecuite formation, crystalliser cooling, centrifugal separation, crystal drying, bagging",
+    "row_order": 142
+  },
+  {
+    "sno": "144",
+    "occupancy": "Lac or Shellac Factories",
+    "iib_code": "2114",
+    "sub_bifurcation": "",
+    "guidewords": "Lac Factory, Shellac Factory,Lac resin, Alcohol, Dyes, Shellac flakes, Buttons, Varnish base",
+    "category": "Manufacturing",
+    "process": "Seedlac washing, melting, filtration, hand stretching, button moulding, flake rolling, solvent extraction, dewaxing",
+    "row_order": 143
+  },
+  {
+    "sno": "145",
+    "occupancy": "Leather Cloth Factories",
+    "iib_code": "2115",
+    "sub_bifurcation": "",
+    "guidewords": "Leather Cloth Factory,PVC/PU resins, Solvents, Base fabrics, Plasticizers, Synthetic leather (PVC/PU coated fabrics)",
+    "category": "Manufacturing",
+    "process": "Compound mixing, knife coating, roll coating, gelation, embossing, curing, backing lamination, surface finishing",
+    "row_order": 144
+  },
+  {
+    "sno": "146",
+    "occupancy": "Lime Kiln",
+    "iib_code": "2117",
+    "sub_bifurcation": "",
+    "guidewords": "Lime Kiln,Limestone; Coal/petcoke; Refractory bricks; Water; Fuel oil/gas; Quicklime; Hydrated lime; Lime slurry; Kiln dust",
+    "category": "Manufacturing",
+    "process": "Stone sizing, kiln charging, calcination, quicklime discharge, cooling, hydration, slaking, screening",
+    "row_order": 145
+  },
+  {
+    "sno": "147",
+    "occupancy": "Lithographic presses",
+    "iib_code": "2118",
+    "sub_bifurcation": "",
+    "guidewords": "Lithographic press,Printing paper; Lithographic plates; Offset ink; Fountain solution; Blanket wash; Gum solution; Lithographic prints; Offset printed sheets; Posters; Labels; Printed books/forms",
+    "category": "Other",
+    "process": "Plate imaging, plate mounting, ink-water balancing, blanket transfer, sheet feeding, offset impression, drying, folding",
+    "row_order": 146
+  },
+  {
+    "sno": "148",
+    "occupancy": "Liquefied Gas Bottling/Recovery Plants",
+    "iib_code": "2119",
+    "sub_bifurcation": "",
+    "guidewords": "Liquefied Gas Bottling Plant,Liquefied Gas Recovery Plant,Bulk liquefied gases (LPG/Ammonia/Chlorine as applicable), Cylinders, Odorants, Filled gas cylinders, Recovered gases",
+    "category": "Manufacturing",
+    "process": "Bulk unloading, vapour compression, liquid transfer, cylinder purging, filling by weight, leak checking, valve fitting, evacuation recovery",
+    "row_order": 147
+  },
+  {
+    "sno": "149",
+    "occupancy": "Malt Extraction Plants",
+    "iib_code": "2120",
+    "sub_bifurcation": "",
+    "guidewords": "Malt Extraction Plant,Barley/Malt, Water, Enzymes, Malt extract, Malt syrup, Spent grains",
+    "category": "Manufacturing",
+    "process": "Grain steeping, germination, kilning, mash conversion, lautering, wort concentration, vacuum evaporation, syrup standardisation",
+    "row_order": 148
+  },
+  {
+    "sno": "150",
+    "occupancy": "Man-made Fibre Manufacturing (using Cellulose)",
+    "iib_code": "2121",
+    "sub_bifurcation": "",
+    "guidewords": "Man-made Fibre Manufacturing ,Cellulose pulp, Sodium hydroxide, Carbon disulfide, Acids, Viscose rayon fibres/filaments, Cellulose acetate fibres",
+    "category": "Manufacturing",
+    "process": "Alkali steeping, xanthation, viscose ageing, dope filtration, wet spinning, coagulation bath operation, filament stretching, washing, crimping",
+    "row_order": 149
+  },
+  {
+    "sno": "151",
+    "occupancy": "Man-made Fibre Manufacturing Plant (Others)",
+    "iib_code": "2122",
+    "sub_bifurcation": "",
+    "guidewords": "Man-made Fibre Manufacturing Plant ,PTA/MEG, Caprolactam, Additives, Catalysts, Polyester fibres/filaments, Nylon fibres",
+    "category": "Manufacturing",
+    "process": "Polymerisation, chip drying, melt spinning, quenching, drawing, texturising, crimping, heat setting, filament winding",
+    "row_order": 150
+  },
+  {
+    "sno": "152",
+    "occupancy": "Manure Blending works",
+    "iib_code": "2123",
+    "sub_bifurcation": "",
+    "guidewords": "Manure Blending works,Urea, DAP, MOP, SSP, Micronutrients, Fillers, Blended fertilisers (customised NPKs)",
+    "category": "Manufacturing",
+    "process": "Ingredient proportioning, ribbon blending, granule mixing, micronutrient dosing, screening, bag filling, weigh batching",
+    "row_order": 151
+  },
+  {
+    "sno": "153",
+    "occupancy": "Match Factories",
+    "iib_code": "2124",
+    "sub_bifurcation": "",
+    "guidewords": "Match Factories,Wood splints, Potassium chlorate, Sulfur, Phosphorus compounds, Paraffin, Safety matches",
+    "category": "Manufacturing",
+    "process": "Splint cutting, paraffin dipping, head composition dipping, striker coating, tray drying, box filling, side pasting, bundle packing",
+    "row_order": 152
+  },
+  {
+    "sno": "154",
+    "occupancy": "Metallizing works (involving metals only)",
+    "iib_code": "2126",
+    "sub_bifurcation": "",
+    "guidewords": "Metallizing works (involving metals only),Metal wire (Al/Cr/Ni), Gases, Power, Metal‑coated components/films",
+    "category": "Manufacturing",
+    "process": "Surface grit blasting, thermal spraying, arc spraying, flame spraying, wire feed spraying, bond coat application, coating build-up, sealant application",
+    "row_order": 153
+  },
+  {
+    "sno": "155",
+    "occupancy": "Metallizing Works (others)",
+    "iib_code": "2127",
+    "sub_bifurcation": "",
+    "guidewords": "Metallizing Works (others),Metal wire, Resins, Solvents, Gases, Metallised films/components",
+    "category": "Manufacturing",
+    "process": "Vacuum deposition, corona treatment, primer coating, aluminium vapour deposition, lacquer coating, curing, film rewinding, slit roll finishing",
+    "row_order": 154
+  },
+  {
+    "sno": "156",
+    "occupancy": "Metal/Tin printers",
+    "iib_code": "2128",
+    "sub_bifurcation": "",
+    "guidewords": "Metal/Tin printers,Tin plates; Metal sheets; Printing inks; Coatings/varnish; Solvents; Printing plates; Printed tin sheets; Metal cans panels; Decorative metal prints; Printed closures",
+    "category": "Other",
+    "process": "Sheet degreasing, base coating, plate registration, offset metal printing, varnish coating, oven curing, sheet stacking, colour matching",
+    "row_order": 155
+  },
+  {
+    "sno": "157",
+    "occupancy": "Mica Products Manufacturing",
+    "iib_code": "2129",
+    "sub_bifurcation": "",
+    "guidewords": "Mica Products Manufacturing,Mica sheets, Resins, Adhesives, Mica insulators, Micanite sheets",
+    "category": "Manufacturing",
+    "process": "Mica splitting, sheet grading, resin impregnation, hot pressing, lamination, punching, die cutting, insulation finishing",
+    "row_order": 156
+  },
+  {
+    "sno": "158",
+    "occupancy": "Mineral Oil blending and processing",
+    "iib_code": "2130",
+    "sub_bifurcation": "",
+    "guidewords": "Mineral Oil blending and processing,Base oils; Additive packages; Viscosity improvers; Drums/containers; Filters; Lubricating oils; Greases/oil blends; Transformer oil blends; Industrial oil products",
+    "category": "Other",
+    "process": "Base stock heating, additive dosing, batch blending, viscosity correction, filtration, dehydration, drum filling, sample testing",
+    "row_order": 157
+  },
+  {
+    "sno": "159",
+    "occupancy": "Mosaic Factories",
+    "iib_code": "2131",
+    "sub_bifurcation": "",
+    "guidewords": "Mosaic Factories,Cement, Marble chips, Pigments, Mosaic tiles",
+    "category": "Manufacturing",
+    "process": "Colour batching, tile mould filling, hydraulic pressing, wet curing, surface grinding, polishing, edge dressing, tile grading",
+    "row_order": 158
+  },
+  {
+    "sno": "160",
+    "occupancy": "Mushroom Growing Premises (Excluding Crops)",
+    "iib_code": "2132",
+    "sub_bifurcation": "",
+    "guidewords": "Mushroom Growing Premises (Excluding Crops),Compost/substrate; Spawn; Casing soil; Water; Disinfectants; Trays/bags; Mushroom growing beds; Spawned substrate; Harvested mushrooms; Compost residue",
+    "category": "Other",
+    "process": "Substrate pasteurisation, spawn inoculation, bag filling, incubation, casing application, humidity control, pinning induction, harvesting",
+    "row_order": 159
+  },
+  {
+    "sno": "161",
+    "occupancy": "Nitro Cellulose Manufacturing - Industrial Grade",
+    "iib_code": "2133",
+    "sub_bifurcation": "",
+    "guidewords": "Nitro Cellulose Manufacturing - Industrial Grade,Cellulose, Nitric acid, Sulfuric acid, Stabilizers, Water, Industrial nitrocellulose (wet/dry)",
+    "category": "Manufacturing",
+    "process": "Cellulose nitration, acid centrifuging, displacement washing, stabilisation boiling, pulp beating, alcohol wetting, dehydration pressing, slurry screening, controlled drying",
+    "row_order": 160
+  },
+  {
+    "sno": "162",
+    "occupancy": "Non-woven fabric Manufacturing",
+    "iib_code": "2134",
+    "sub_bifurcation": "",
+    "guidewords": "Non-woven fabric Manufacturing,PP/PE/PET fibres/chips, Binders, Additives, Non‑woven rolls (spunbond/meltblown/needle‑punched)",
+    "category": "Manufacturing",
+    "process": "Web formation, fibre carding, air laying, thermal bonding, chemical bonding, hydroentangling, needle entanglement, calendaring, roll winding",
+    "row_order": 161
+  },
+  {
+    "sno": "163",
+    "occupancy": "Oil Distillation Plants (essential)",
+    "iib_code": "2136",
+    "sub_bifurcation": "",
+    "guidewords": "Oil Distillation Plants (essential),Aromatic/medicinal plants, Water/Steam, Essential oils, Hydrosols",
+    "category": "Manufacturing",
+    "process": "Steam distillation, hydrodistillation, vapour condensation, oil-water separation, fractional recovery, vacuum concentration, essence collection, residue draining",
+    "row_order": 162
+  },
+  {
+    "sno": "164",
+    "occupancy": "Oil Mills refining (Veg/Animal)",
+    "iib_code": "2137",
+    "sub_bifurcation": "",
+    "guidewords": "Oil Mills refining (Veg/Animal), refinery operation for crude edible oil, edible oil solvent extraction plant,Crude oils, Caustic, Phosphoric acid, Bleaching earth, Activated carbon, Refined edible oils, Vanaspati (if hydrogenation)",
+    "category": "Manufacturing",
+    "process": "Degumming, alkali neutralisation, Adsorptive oil decolourisation, deodorisation, winterisation, hydrogenation, filtration polishing, interesterification, final filling",
+    "row_order": 163
+  },
+  {
+    "sno": "165",
+    "occupancy": "Oil Mills (Vegetable)",
+    "iib_code": "2138",
+    "sub_bifurcation": "",
+    "guidewords": "Oil Mills (Vegetable), oil mills with expeller process ,Oilseeds, Steam, Crude vegetable oil, De‑oiled cake",
+    "category": "Manufacturing",
+    "process": "Seed cleaning, seed cracking, cooking/conditioning, expeller pressing, cake discharge, crude oil filtration, settling, tank transfer",
+    "row_order": 164
+  },
+  {
+    "sno": "166",
+    "occupancy": "Oil and Leather Cloth Factories",
+    "iib_code": "2139",
+    "sub_bifurcation": "",
+    "guidewords": "Oil and Leather Cloth Factories,Base fabrics, Drying oils/varnishes, PVC/PU resins, Plasticizers, Oil cloth, Leather cloth (coated fabrics)",
+    "category": "Manufacturing",
+    "process": "Fabric coating, knife-over-roll application, varnish spreading, plastisol coating, gelation, embossing, curing, roll finishing",
+    "row_order": 165
+  },
+  {
+    "sno": "167",
+    "occupancy": "Paint factories (Water based)",
+    "iib_code": "2140",
+    "sub_bifurcation": "",
+    "guidewords": "Paint factories (Water based),Acrylic emulsions, TiO2/Pigments, Water, Dispersants, Thickeners, Biocides, Water‑based paints, Primers, Emulsions",
+    "category": "Manufacturing",
+    "process": "Pigment dispersion, emulsion let-down, high-speed mixing, bead milling, tinting, viscosity correction, filtration, can filling",
+    "row_order": 166
+  },
+  {
+    "sno": "168",
+    "occupancy": "Paint (others) and Varnish Factories",
+    "iib_code": "2141",
+    "sub_bifurcation": "",
+    "guidewords": "Paint (others) and Varnish Factories,Solvents, Alkyd resins, Pigments, Additives, Driers, Solvent‑based paints, Varnishes, Enamels",
+    "category": "Manufacturing",
+    "process": "Resin cooking, solvent let-down, pigment grinding, high-shear dispersion, varnish boiling, shade matching, filtration, tin filling",
+    "row_order": 167
+  },
+  {
+    "sno": "169",
+    "occupancy": "Paints - Nitrocellulose based",
+    "iib_code": "2142",
+    "sub_bifurcation": "",
+    "guidewords": "Paints - Nitrocellulose based,Nitrocellulose resin; Solvents; Plasticizers; Pigments; Driers; Additives; Metal/HDPE containers; NC lacquer; Nitrocellulose paints; Fast-drying coatings; Thinners",
+    "category": "Other",
+    "process": "Lacquer compounding, solvent blending, resin dissolution, pigment dispersion, viscosity adjustment, pressure filtration, spray consistency testing, container filling",
+    "row_order": 168
+  },
+  {
+    "sno": "170",
+    "occupancy": "Pan Masala making",
+    "iib_code": "2143",
+    "sub_bifurcation": "",
+    "guidewords": "Pan Masala making,Areca nut/supari; Catechu; Lime; Flavours; Spices; Menthol; Packaging pouches; Pan masala; Supari mix; Mouth freshener sachets; Flavoured areca nut products",
+    "category": "Other",
+    "process": "Ingredient roasting, supari slicing, flavour spraying, tumbling, menthol dosing, pouch filling, nitrogen flushing, sachet sealing",
+    "row_order": 169
+  },
+  {
+    "sno": "171",
+    "occupancy": "Particle Board Manufacturing",
+    "iib_code": "2145",
+    "sub_bifurcation": "",
+    "guidewords": "Particle Board Manufacturing,Wood chips, Resins, Wax, Hardener, Particle boards, MDF",
+    "category": "Manufacturing",
+    "process": "Chip drying, glue blending, mat forming, hot pressing, board trimming, sanding, thickness calibration, surface lamination",
+    "row_order": 170
+  },
+  {
+    "sno": "172",
+    "occupancy": "Pencil Manufacturing",
+    "iib_code": "2146",
+    "sub_bifurcation": "",
+    "guidewords": "Pencil Manufacturing,Wood slats, Graphite/clay, Paint, Ferrules, Erasers, Lead pencils, Colour pencils",
+    "category": "Manufacturing",
+    "process": "Slat grooving, lead insertion, sandwich bonding, shaping, lacquer coating, ferrule crimping, eraser tipping, point sharpening",
+    "row_order": 171
+  },
+  {
+    "sno": "173",
+    "occupancy": "Petroleum Coke Calcination",
+    "iib_code": "2147",
+    "sub_bifurcation": "",
+    "guidewords": "Petroleum Coke Calcination,Green petroleum coke; Fuel gas/oil; Refractories; Cooling water; Electricity; Calcined petroleum coke; Carbon fines; Heat recovery output",
+    "category": "Other",
+    "process": "Rotary kiln feeding, thermal devolatilisation, calciner firing, quench cooling, dust collection, rotary cooler discharge, product sizing",
+    "row_order": 172
+  },
+  {
+    "sno": "174",
+    "occupancy": "Plywood / Wood veneering Factories/ Laminating Factories",
+    "iib_code": "2149",
+    "sub_bifurcation": "",
+    "guidewords": "Plywood / Wood veneering Factories/ Laminating Factories,Timber/Veneer, Phenolic/UF resins, Adhesives, Plywood, Blockboard, Laminated boards",
+    "category": "Manufacturing",
+    "process": "Log peeling, veneer clipping, veneer drying, glue spreading, lay-up assembly, hot pressing, panel trimming, sanding calibration",
+    "row_order": 173
+  },
+  {
+    "sno": "175",
+    "occupancy": "Polyester Film Manufacturing / BOPP Film Manufacturing",
+    "iib_code": "2150",
+    "sub_bifurcation": "",
+    "guidewords": "Polyester Film Manufacturing / BOPP Film Manufacturing,PET chips/Polyester resin, BOPP resin, Additives, Slip/Antiblock, Polyester films, BOPP films",
+    "category": "Manufacturing",
+    "process": "Melt extrusion, chill casting, biaxial stretching, tentering, heat setting, corona treatment, thickness gauging, slitting",
+    "row_order": 174
+  },
+  {
+    "sno": "176",
+    "occupancy": "Poultry Farms (Excluding birds therein)",
+    "iib_code": "2152",
+    "sub_bifurcation": "",
+    "guidewords": "Poultry Farms (Excluding birds therein),Feed; Water; Litter material; Disinfectants; Vaccination consumables; Farm equipment; Eggs; Poultry manure; Farm service output; Litter waste",
+    "category": "Other",
+    "process": "Brooder preparation, litter spreading, feeder line operation, drinker line flushing, ventilation control, manure removal, shed disinfection, egg collection support",
+    "row_order": 175
+  },
+  {
+    "sno": "177",
+    "occupancy": "Presses for coir fibres/waste/Grass/fodder/boosa/Jute",
+    "iib_code": "2153",
+    "sub_bifurcation": "",
+    "guidewords": "Presses for coir fibres/waste/Grass/fodder/boosa/Jute,Coir fibre/waste; Grass; Fodder; Boosa; Jute; Bale straps; Twine; Pressed coir bales; Fodder bales; Jute bales; Grass/boosa bales",
+    "category": "Other",
+    "process": "Loose material feeding, hydraulic baling, compression pressing, bale tying, bale ejection, density setting, stack curing",
+    "row_order": 176
+  },
+  {
+    "sno": "178",
+    "occupancy": "Presses for coir yarn / cotton/senna leaves",
+    "iib_code": "2154",
+    "sub_bifurcation": "",
+    "guidewords": "Presses for coir yarn / cotton/senna leaves,Coir yarn; Cotton; Senna leaves; Bale ties; Packing cloth; Press oil; Pressed yarn bales; Cotton bales; Senna leaf bales",
+    "category": "Other",
+    "process": "Fibre bale charging, hydraulic compression, bundle pressing, strapping, bale wrapping, moisture conditioning, pressed pack ejection",
+    "row_order": 177
+  },
+  {
+    "sno": "179",
+    "occupancy": "Presses for carpets, rugs and tobacco",
+    "iib_code": "2155",
+    "sub_bifurcation": "",
+    "guidewords": "Presses for carpets, rugs and tobacco,Carpets; Rugs; Tobacco leaves; Packing material; Bale straps; Pressing consumables; Pressed carpet/rug bales; Tobacco bales; Compressed packed goods",
+    "category": "Other",
+    "process": "Layered pack loading, hydraulic compression, bale forming, strap tightening, pressed bundle ejection, wrapper stitching",
+    "row_order": 178
+  },
+  {
+    "sno": "180",
+    "occupancy": "Presses for hides and skins",
+    "iib_code": "2156",
+    "sub_bifurcation": "",
+    "guidewords": "Presses for hides and skins,Hides; Skins; Salt; Preservatives; Packing material; Bale straps; Pressed hide bundles; Skin bales; Preserved hide/skin packs",
+    "category": "Other",
+    "process": "Salted bundle stacking, hydraulic hide pressing, moisture draining, bale strapping, preserved pack wrapping, compressed bundle handling",
+    "row_order": 179
+  },
+  {
+    "sno": "181",
+    "occupancy": "Printing Ink Manufacturing / Roller composition factories",
+    "iib_code": "2157",
+    "sub_bifurcation": "",
+    "guidewords": "Printing Ink Manufacturing / Roller composition factories,Pigments, Resins, Solvents/Oils, Waxes, Additives, Printing inks (offset/gravure/flexo), Ink vehicles",
+    "category": "Manufacturing",
+    "process": "Vehicle preparation, pigment wetting, triple-roll milling, bead milling, viscosity adjustment, tack correction, deaeration, cartridge/tin filling",
+    "row_order": 180
+  },
+  {
+    "sno": "182",
+    "occupancy": "Pulverising Plants (Metals and non-hazardous goods)",
+    "iib_code": "2159",
+    "sub_bifurcation": "",
+    "guidewords": "Pulverising Plants (Metals and non-hazardous goods),Metal lumps/ingots, Grinding media, Inert gas, Metal powders",
+    "category": "Manufacturing",
+    "process": "Jaw crushing, hammer milling, ball milling, air classification, cyclone separation, powder sieving, dust collection, bag filling",
+    "row_order": 181
+  },
+  {
+    "sno": "183",
+    "occupancy": "Pulverizing Plants (Others)",
+    "iib_code": "2160",
+    "sub_bifurcation": "",
+    "guidewords": "Pulverizing Plants (Others),Minerals/chemicals, Grinding media, Powders (minerals/chemicals)",
+    "category": "Manufacturing",
+    "process": "Feed crushing, impact milling, attrition grinding, micronisation, air separation, sieve grading, powder blending, bulk packing",
+    "row_order": 182
+  },
+  {
+    "sno": "184",
+    "occupancy": "Rice Polishing Units",
+    "iib_code": "2162",
+    "sub_bifurcation": "",
+    "guidewords": "Rice Polishing Units,`Milled rice; Water mist/polishing agents; Emery rollers; Packaging bags; Polished rice; Rice bran; Broken rice; Rice husk dust",
+    "category": "Other",
+    "process": "Mist polishing, friction whitening, silky finishing, bran aspiration, length grading, broken separation, colour sorting, final bagging",
+    "row_order": 183
+  },
+  {
+    "sno": "185",
+    "occupancy": "Rope works (Plastic), Assembling of Plastic Goods such as Toys and the like",
+    "iib_code": "2163",
+    "sub_bifurcation": "",
+    "guidewords": "Rope works (Plastic), Assembling of Plastic Goods such as Toys and the like,PP/PE granules, Masterbatches, Toy components, Plastic ropes, Assembled plastic goods/toys",
+    "category": "Manufacturing",
+    "process": "Monofilament extrusion, tape stretching, strand twisting, rope laying, toy snap-fitting, ultrasonic joining, screw fastening, assembly line packing",
+    "row_order": 184
+  },
+  {
+    "sno": "186",
+    "occupancy": "Rope Works (others)",
+    "iib_code": "2164",
+    "sub_bifurcation": "",
+    "guidewords": "Rope Works (others),Natural fibres (coir/jute/cotton), Twines, Ropes",
+    "category": "Manufacturing",
+    "process": "Fibre hackling, sliver preparation, yarn twisting, strand forming, rope laying, tar treatment, coil winding, hank bundling",
+    "row_order": 185
+  },
+  {
+    "sno": "187",
+    "occupancy": "Rubber Factories",
+    "iib_code": "2165",
+    "sub_bifurcation": "",
+    "guidewords": "Rubber Factories, Processing of raw rubbers wih operations like compounding, vulcanization and extrusion etc.,Natural/Synthetic rubber, Carbon black, Sulfur, Oils, Accelerators, Rubber sheets, Moulded rubber products",
+    "category": "Manufacturing",
+    "process": "Mastication, compounding, mixing on mill, calendering, extrusion, compression moulding, vulcanisation, trimming",
+    "row_order": 186
+  },
+  {
+    "sno": "188",
+    "occupancy": "Rubber Goods Mfg with Spreading",
+    "iib_code": "2166",
+    "sub_bifurcation": "",
+    "guidewords": "calendering , spreading of latex or rubber compound over surface to reduce thickness or flatten it, cement solution, use of solvents like hexane ,heptane etf,Rubber latex/solution, Solvents, Additives, Rubberised/Coated fabrics",
+    "category": "Manufacturing",
+    "process": "Cement mixing, fabric spreading, solvent evaporation, multi-pass coating, calendared sheet laying, vulcanised bonding, roll curing, fabric stripping",
+    "row_order": 187
+  },
+  {
+    "sno": "189",
+    "occupancy": "Rubber Goods Manufacturing without spreading",
+    "iib_code": "2167",
+    "sub_bifurcation": "",
+    "guidewords": "Shaping of rubber products using operations like compression molding, dipping, and extrusion etc,Natural/Synthetic rubber, Carbon black, Sulfur, Accelerators, Oils, Moulded rubber goods (seals, gaskets, hoses)",
+    "category": "Manufacturing",
+    "process": "Compound mixing, preform cutting, compression moulding, transfer moulding, extrusion, dipping, vulcanisation, flash trimming",
+    "row_order": 188
+  },
+  {
+    "sno": "190",
+    "occupancy": "Salt crushing Factories and Refineries",
+    "iib_code": "2168",
+    "sub_bifurcation": "",
+    "guidewords": "Salt crushing Factories and Refineries,Raw salt, Iodine, Anticaking agents, Refined salt, Iodized salt",
+    "category": "Manufacturing",
+    "process": "Brine washing, crystal crushing, iodisation, centrifuge drying, fluid-bed drying, size screening, anti-caking dosing, pouch filling",
+    "row_order": 189
+  },
+  {
+    "sno": "191",
+    "occupancy": "Silk Mills / Spun Silk Mills",
+    "iib_code": "2171",
+    "sub_bifurcation": "",
+    "guidewords": "Silk Mills / Spun Silk Mills,Silk cocoons, Raw silk, Dyes, Silk yarn, Silk fabric",
+    "category": "Manufacturing",
+    "process": "Cocoon cooking, reeling, degumming, throwing, doubling, dyeing, loom weaving, fabric finishing",
+    "row_order": 190
+  },
+  {
+    "sno": "192",
+    "occupancy": "Snuff Manufacturing",
+    "iib_code": "2172",
+    "sub_bifurcation": "",
+    "guidewords": "Snuff Manufacturing,Tobacco, Flavourings, Menthol, Salt, Snuff (moist/dry)",
+    "category": "Manufacturing",
+    "process": "Leaf conditioning, stem removal, roasting, fine grinding, sieving, flavour blending, moisture balancing, tin filling",
+    "row_order": 191
+  },
+  {
+    "sno": "193",
+    "occupancy": "Soap Manufacturing",
+    "iib_code": "2173",
+    "sub_bifurcation": "",
+    "guidewords": "Soap Manufacturing,Fatty acids/Oils, Caustic soda, Fragrances, Fillers, Colours, Toilet soap, Laundry soap, Liquid handwash",
+    "category": "Manufacturing",
+    "process": "Saponification, neat soap separation, vacuum drying, plodding, milling, bar extrusion, stamping, wrapper packing",
+    "row_order": 192
+  },
+  {
+    "sno": "194",
+    "occupancy": "Sponge Iron Plants",
+    "iib_code": "2174",
+    "sub_bifurcation": "",
+    "guidewords": "Sponge Iron Plants,Iron ore pellets/lumps, Non‑coking coal, Dolomite, Sponge iron (DRI)",
+    "category": "Manufacturing",
+    "process": "Kiln charging, solid-state reduction, rotary kiln operation, cooler discharge, magnetic separation, char screening, product briquetting, stack feeding",
+    "row_order": 193
+  },
+  {
+    "sno": "195",
+    "occupancy": "Spray Painting, Powder coating",
+    "iib_code": "2175",
+    "sub_bifurcation": "",
+    "guidewords": "Spray Painting, Powder coating,Paints; Powder coating powder; Thinners; Pretreatment chemicals; Compressed air; Masking materials; Painted components; Powder-coated components; Finished coated articles",
+    "category": "Other",
+    "process": "Surface pretreatment, phosphating, spray booth application, electrostatic powder deposition, flash-off holding, oven curing, coating thickness checking",
+    "row_order": 194
+  },
+  {
+    "sno": "196",
+    "occupancy": "Stables (excluding animals)",
+    "iib_code": "2176",
+    "sub_bifurcation": "",
+    "guidewords": "Stables (excluding animals),Hay/fodder; Bedding straw; Water; Cleaning chemicals; Tack/equipment; Stable fittings; Stable services; Manure; Used bedding; Maintained animal housing",
+    "category": "Other",
+    "process": "Stall mucking, bedding replacement, feed trough cleaning, water trough sanitation, tack room upkeep, manure carting, floor disinfection",
+    "row_order": 195
+  },
+  {
+    "sno": "197",
+    "occupancy": "Starch Factories",
+    "iib_code": "2177",
+    "sub_bifurcation": "",
+    "guidewords": "Starch Factories,Maize/Tapioca, Sulfur dioxide, Enzymes, Acids/alkali, Native starch, Liquid glucose, Dextrose",
+    "category": "Manufacturing",
+    "process": "Wet steeping, germ separation, fibre washing, starch slurry refining, gluten separation, hydrocyclone washing, flash starch drying, powder packing",
+    "row_order": 196
+  },
+  {
+    "sno": "198",
+    "occupancy": "Surgical Cotton Manufacturing",
+    "iib_code": "2181",
+    "sub_bifurcation": "",
+    "guidewords": "Surgical Cotton Manufacturing,Raw cotton, Chemicals (bleach), Water, Absorbent cotton, Bandages",
+    "category": "Manufacturing",
+    "process": "Kier boiling, Absorbent cotton kier bleaching, washing, hydro extraction, carding, lap formation, absorbency treatment, roll cutting, sterilised packing",
+    "row_order": 197
+  },
+  {
+    "sno": "199",
+    "occupancy": "Tapioca factories",
+    "iib_code": "2184",
+    "sub_bifurcation": "",
+    "guidewords": "Tapioca factories,Cassava (tapioca roots), Water, Chemicals, Sago pearls, Tapioca starch",
+    "category": "Manufacturing",
+    "process": "Root washing, rasping, starch milk extraction, settling, dewatering, pearl forming, roasting, drying, grading",
+    "row_order": 198
+  },
+  {
+    "sno": "200",
+    "occupancy": "Tarpaulin and canvas proofing factories",
+    "iib_code": "2185",
+    "sub_bifurcation": "",
+    "guidewords": "Tarpaulin and canvas proofing factories,Canvas fabrics, Waterproofing chemicals (wax/bitumen/PU), Dyes, Tarpaulins, Waterproofed fabrics",
+    "category": "Manufacturing",
+    "process": "Fabric scouring, waterproof compound preparation, roller coating, wax impregnation, drying stentering, seam sealing, eyelet punching, fold packing",
+    "row_order": 199
+  },
+  {
+    "sno": "201",
+    "occupancy": "Tea blending/packing factories",
+    "iib_code": "2186",
+    "sub_bifurcation": "",
+    "guidewords": "Tea blending/packing factories,Bulk teas, Flavours, Packaging laminates/cartons, Blended packet tea, Tea bags",
+    "category": "Manufacturing",
+    "process": "Leaf grade blending, aroma dosing, sieve cleaning, volumetric dosing, pyramid bag forming, sachet filling, nitrogen flushing, pouch sealing, carton sleeving",
+    "row_order": 200
+  },
+  {
+    "sno": "202",
+    "occupancy": "Tea Factories",
+    "iib_code": "2187",
+    "sub_bifurcation": "",
+    "guidewords": "Tea Factories,Green tea leaf, Fuel, Packaging materials, Black tea (CTC/Orthodox), Tea dust",
+    "category": "Manufacturing",
+    "process": "Withering, CTC maceration, orthodox rolling, enzymatic oxidation, fluid-bed drying, fibre extraction, grade sorting, dust separation",
+    "row_order": 201
+  },
+  {
+    "sno": "203",
+    "occupancy": "Tissue Culture Premises (Excluding Crops)",
+    "iib_code": "2192",
+    "sub_bifurcation": "",
+    "guidewords": "Tissue Culture Premises (Excluding Crops),Culture media; Agar; Plant explants; Growth hormones; Sterile vessels; Disinfectants; Tissue culture plantlets; Callus cultures; Rooted saplings; Sterile cultures",
+    "category": "Other",
+    "process": "Media sterilisation, explant surface sterilisation, aseptic inoculation, shoot multiplication, rooting induction, subculture transfer, hardening, micropropagation",
+    "row_order": 202
+  },
+  {
+    "sno": "204",
+    "occupancy": "Tobacco Curing / Redrying Factories",
+    "iib_code": "2193",
+    "sub_bifurcation": "",
+    "guidewords": "Tobacco Curing / Redrying Factories,Raw tobacco leaves, Steam, Cured/redried tobacco",
+    "category": "Manufacturing",
+    "process": "Leaf conditioning, flue curing, bulk curing, moisture ordering, lamina separation, redrying tunnel operation, stem stripping, bale conditioning",
+    "row_order": 203
+  },
+  {
+    "sno": "205",
+    "occupancy": "Tobacco grinding/ crushing Manufacturing",
+    "iib_code": "2194",
+    "sub_bifurcation": "",
+    "guidewords": "Tobacco grinding/ crushing Manufacturing,Tobacco leaves, Flavours, Ground tobacco blends",
+    "category": "Manufacturing",
+    "process": "Leaf conditioning, stem removal, hammer milling, fine grinding, sieve classification, flavour dosing, moisture balancing, pouch filling",
+    "row_order": 204
+  },
+  {
+    "sno": "206",
+    "occupancy": "Turpentine and rosin distilleries",
+    "iib_code": "2195",
+    "sub_bifurcation": "",
+    "guidewords": "Turpentine and rosin distilleries,Pine resin/oleoresin; Gum turpentine feed; Steam; Fuel; Drums/containers; Turpentine oil; Rosin; Pine oil fractions; Distillation residues",
+    "category": "Other",
+    "process": "Resin melting, steam stripping, fractional distillation, vacuum distillation, condensate separation, rosin settling, flaking, barrel filling",
+    "row_order": 205
+  },
+  {
+    "sno": "207",
+    "occupancy": "Tyre Retreading and Resoling factories",
+    "iib_code": "2197",
+    "sub_bifurcation": "",
+    "guidewords": "Tyre Retreading and Resoling factories,Precured treads, Bonding gum, Vulcanising cement, Retreaded tyres",
+    "category": "Manufacturing",
+    "process": "Casing inspection, tread buffing, skiving, cement application, tread building, envelope fitting, autoclave curing, final trimming",
+    "row_order": 206
+  },
+  {
+    "sno": "208",
+    "occupancy": "Umbrella Assembly factories",
+    "iib_code": "2198",
+    "sub_bifurcation": "",
+    "guidewords": "Umbrella Assembly factories,Fabric, Ribs, Shafts, Handles, Tips, Umbrellas",
+    "category": "Manufacturing",
+    "process": "Canopy panel cutting, panel stitching, frame riveting, runner fitting, tip crimping, handle fixing, canopy mounting, opening-closing testing",
+    "row_order": 207
+  },
+  {
+    "sno": "209",
+    "occupancy": "Velvet Cloth Manufacturing",
+    "iib_code": "2199",
+    "sub_bifurcation": "",
+    "guidewords": "Velvet Cloth Manufacturing,Pile yarns, Base yarns, Dyes, Velvet fabrics",
+    "category": "Manufacturing",
+    "process": "Double-cloth weaving, pile formation, wire insertion, pile cutting, steaming, shearing, brushing, calendaring",
+    "row_order": 208
+  },
+  {
+    "sno": "210",
+    "occupancy": "Vermicelli factories",
+    "iib_code": "2200",
+    "sub_bifurcation": "",
+    "guidewords": "Vermicelli factories,Wheat flour/semolina, Water, Salt, Vermicelli, Noodles (if applicable)",
+    "category": "Manufacturing",
+    "process": "Dough mixing, extrusion, strand cutting, steaming, hot-air drying, cooling, length sizing, pouch filling",
+    "row_order": 209
+  },
+  {
+    "sno": "211",
+    "occupancy": "Weigh Bridges",
+    "iib_code": "2201",
+    "sub_bifurcation": "",
+    "guidewords": "Weigh Bridges,Load cells; Steel platform; Indicators; Junction boxes; Cables; Calibration weights; Vehicle weight records; Weighment slips; Calibrated weighing service",
+    "category": "Infrastructure/Utilities",
+    "process": "Vehicle positioning, tare capture, gross load capture, axle weighing, calibration check, ticket generation, data logging",
+    "row_order": 210
+  },
+  {
+    "sno": "212",
+    "occupancy": "Weaving Mills",
+    "iib_code": "2202",
+    "sub_bifurcation": "",
+    "guidewords": "Weaving Mills, knitting, manufacturing of fabric from yarn,looms, grey fabric,Yarn (cotton/polyester/viscose), Sizing chemicals, Grey fabrics, Woven fabrics",
+    "category": "Manufacturing",
+    "process": "Warping, sizing, drawing-in, pirn winding, shedding, picking, beating-up, loom operation, cloth inspection",
+    "row_order": 211
+  },
+  {
+    "sno": "213",
+    "occupancy": "Wheat Threshers",
+    "iib_code": "2203",
+    "sub_bifurcation": "",
+    "guidewords": "Wheat Threshers,Wheat crop/sheaves; Diesel/electric power; Belts; Sieves; Lubricants; Threshed wheat grain; Wheat straw; Chaff",
+    "category": "Other",
+    "process": "Crop feeding, drum threshing, concave separation, blower winnowing, sieve cleaning, straw discharge, grain bagging",
+    "row_order": 212
+  },
+  {
+    "sno": "214",
+    "occupancy": "Wood seasoning/treatment/ impregnation",
+    "iib_code": "2204",
+    "sub_bifurcation": "",
+    "guidewords": "Wood seasoning/treatment/ impregnation,Timber; Preservative chemicals; Steam/heat; Water; Treatment salts; Fuel; Seasoned timber; Treated wood; Impregnated poles/planks",
+    "category": "Other",
+    "process": "Kiln drying, air seasoning, steam conditioning, vacuum-pressure treatment, preservative uptake, moisture equalisation, retention checking",
+    "row_order": 213
+  },
+  {
+    "sno": "215",
+    "occupancy": "Woollen Mills/Fur garments and accessories",
+    "iib_code": "2206",
+    "sub_bifurcation": "",
+    "guidewords": "Woollen Mills/Fur garments and accessories,Wool fibre, Dyes, Auxiliaries, Woollen yarn, Fabric, Garments",
+    "category": "Manufacturing",
+    "process": "Fibre carding, gilling, combing, roving, worsted spinning, fulling, raising, shearing, decatising",
+    "row_order": 214
+  },
+  {
+    "sno": "216",
+    "occupancy": "Yarn Processing",
+    "iib_code": "2207",
+    "sub_bifurcation": "",
+    "guidewords": "Yarn Processing, yarn dyeing and printing, coloring yarn,Yarn; Dyes; Bleaching chemicals; Softeners; Sizing chemicals; Water; Dyed yarn; Bleached yarn; Finished yarn; Processed cones/hanks",
+    "category": "Other",
+    "process": "Hank coloration, cone coloration, peroxide bleaching, mercerising, softener padding, steam conditioning, cone rewinding, package drying",
+    "row_order": 215
+  },
+  {
+    "sno": "217",
+    "occupancy": "Zip fasteners Manufacturing",
+    "iib_code": "2208",
+    "sub_bifurcation": "",
+    "guidewords": "Zip fasteners Manufacturing,Brass wire/strip, Polyester tapes, Sliders, Dyeing chemicals, Zippers/zip fasteners",
+    "category": "Manufacturing",
+    "process": "Tape weaving, coil forming, element forming, chain gapping, slider insertion, top-stop fixing, bottom-stop fixing, length cutting",
+    "row_order": 216
+  },
+  {
+    "sno": "218",
+    "occupancy": "Contractors Plant and Machinery anywhere in India (at specified locations)",
+    "iib_code": "2209",
+    "sub_bifurcation": "",
+    "guidewords": "Contractors Plant and Machinery anywhere in India (at specified locations),Diesel; Lubricants; Hydraulic fluids; Spare parts; Tyres/tracks; Batteries; Construction machinery service; Earthmoving output; Site equipment support",
+    "category": "Other",
+    "process": "Fleet mobilisation, excavator operation, crane lifting, dozer grading, trenching, hydraulic attachment fitting, preventive maintenance, refuelling",
+    "row_order": 217
+  },
+  {
+    "sno": "219",
+    "occupancy": "Electric Generation Stations - Others",
+    "iib_code": "2210",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Generation Stations - Others,Fuel/energy source; Turbine oil; Generator spares; Transformer oil; Water; Control consumables; Electricity; Grid power; Captive power output",
+    "category": "Infrastructure/Utilities",
+    "process": "Prime mover operation, generator excitation, frequency synchronisation, load dispatching, step-up transformation, switchyard evacuation",
+    "row_order": 218
+  },
+  {
+    "sno": "220",
+    "occupancy": "Automobile Filter Manufacturing",
+    "iib_code": "2212",
+    "sub_bifurcation": "",
+    "guidewords": "Automobile Filter Manufacturing,Filter media, Metal end caps, Adhesives, Rubber seals, Air/oil/fuel filters",
+    "category": "Manufacturing",
+    "process": "Media pleating, pleat curing, end-cap crimping, adhesive potting, gasket fitting, spiral winding, leak testing, flow testing",
+    "row_order": 219
+  },
+  {
+    "sno": "221",
+    "occupancy": "Lignite Handling System",
+    "iib_code": "2213",
+    "sub_bifurcation": "",
+    "guidewords": "Lignite Handling System,Lignite; Conveyor belts; Crusher spares; Idlers; Dust suppression water; Lubricants; Crushed lignite; Conveyed lignite; Prepared boiler feed fuel",
+    "category": "Other",
+    "process": "Hopper feeding, belt conveying, primary crushing, screening, magnetic separation, stacker-reclaimer operation, dust suppression, bunker feeding",
+    "row_order": 220
+  },
+  {
+    "sno": "222",
+    "occupancy": "Nitro Cellulose Manufacturing - Others",
+    "iib_code": "2214",
+    "sub_bifurcation": "",
+    "guidewords": "Nitro Cellulose Manufacturing - Others,Cellulose, Nitric acid, Sulfuric acid, Stabilizers, Water, Nitrocellulose (industrial grade)",
+    "category": "Manufacturing",
+    "process": "Cellulose nitration, acid centrifuging, displacement washing, stabilisation boiling, alcohol wetting, dehydration pressing, slurry screening, controlled drying",
+    "row_order": 221
+  },
+  {
+    "sno": "223",
+    "occupancy": "Electric Generation Stations - Thermal Power stations",
+    "iib_code": "2217",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Generation Stations - Thermal Power stations, coal and wood fired power plants,Coal/lignite/gas/oil; Demineralized water; Boiler chemicals; Turbine oil; Limestone; Spares; Electricity; Steam power; Fly ash; Bottom ash",
+    "category": "Infrastructure/Utilities",
+    "process": "Boiler firing, pulverised fuel combustion, steam generation, turbine expansion, generator excitation, condenser cooling, ash handling, flue-gas treatment",
+    "row_order": 222
+  },
+  {
+    "sno": "224",
+    "occupancy": "Electric Generation Stations - Solar Power stations",
+    "iib_code": "2218",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Generation Stations - Solar Power stations,Solar modules; Inverters; DC cables; Mounting structures; Batteries; Transformer oil; Solar electricity; Grid-fed renewable power,solar panels",
+    "category": "Infrastructure/Utilities",
+    "process": "Photovoltaic conversion, inverter synchronisation, DC string monitoring, maximum power point tracking, tracker alignment, module cleaning, grid evacuation",
+    "row_order": 223
+  },
+  {
+    "sno": "225",
+    "occupancy": "Electric Generation Stations - Windmill",
+    "iib_code": "2219",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Generation Stations - Windmill,Wind turbine blades; Gear oil; Hydraulic oil; Nacelle components; Tower sections; Control spares; Wind electricity; Renewable power output",
+    "category": "Infrastructure/Utilities",
+    "process": "Rotor yaw control, blade pitch control, nacelle operation, generator conversion, gearbox lubrication, brake actuation, grid synchronisation",
+    "row_order": 224
+  },
+  {
+    "sno": "226",
+    "occupancy": "Nuclear Power Station",
+    "iib_code": "2220",
+    "sub_bifurcation": "",
+    "guidewords": "Nuclear Power Station,Nuclear fuel assemblies; Heavy/light water; Control rods; Coolant chemicals; Turbine oil; Spares; Electricity; Nuclear power; Spent fuel; Low-level radioactive waste",
+    "category": "Infrastructure/Utilities",
+    "process": "Reactor criticality control, neutron moderation, coolant circulation, steam generation, turbine generation, containment ventilation, spent fuel cooling, radiation monitoring",
+    "row_order": 225
+  },
+  {
+    "sno": "227",
+    "occupancy": "Electric Generation Stations - Biomass Power Stations",
+    "iib_code": "2221",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Generation Stations - Biomass Power Stations,Biomass fuel; Bagasse; Rice husk; Wood chips; Boiler chemicals; Water; Lubricants; Electricity; Steam; Biomass ash; Renewable power output",
+    "category": "Infrastructure/Utilities",
+    "process": "Fuel shredding, grate firing, boiler combustion, steam generation, turbine generation, ash removal, flue-gas cleaning, grid synchronisation",
+    "row_order": 226
+  },
+  {
+    "sno": "229",
+    "occupancy": "Disposable Diaper Manufacturing",
+    "iib_code": "2231",
+    "sub_bifurcation": "",
+    "guidewords": "Disposable Diaper Manufacturing,Fluff pulp, Superabsorbent polymer (SAP), Nonwovens, Elastics, Adhesives, Baby diapers, Adult diapers",
+    "category": "Manufacturing",
+    "process": "Core forming, absorbent dosing, topsheet lamination, acquisition layer placement, elastic attachment, side sealing, waistband application, contour cutting, folding",
+    "row_order": 227
+  },
+  {
+    "sno": "230",
+    "occupancy": "Sports Goods Manufacturing",
+    "iib_code": "2232",
+    "sub_bifurcation": "",
+    "guidewords": "Sports Goods Manufacturing, products related to sports,Wood, Leather, Rubber, Plastics, Fabrics, Adhesives, Bats, Balls, Racquets, Protective gear, Sports accessories",
+    "category": "Manufacturing",
+    "process": "Panel cutting, bladder moulding, bat shaping, ball stitching, racquet stringing, grip wrapping, protective pad stitching, vulcanised ball curing, surface finishing",
+    "row_order": 228
+  },
+  {
+    "sno": "231",
+    "occupancy": "Analytical / Quality Control Laboratories",
+    "iib_code": "3001",
+    "sub_bifurcation": "",
+    "guidewords": "Analytical / Quality Control Laboratories,Samples; Reagents; Solvents; Reference standards; Glassware; Lab consumables; Test reports; Analytical results; Quality certificates; Calibrated data",
+    "category": "Service/Retail",
+    "process": "Sample preparation, wet chemistry analysis, titration, chromatography, spectroscopy, microbial plating, stability testing, calibration verification, result validation",
+    "row_order": 229
+  },
+  {
+    "sno": "232",
+    "occupancy": "Boiler House",
+    "iib_code": "3002",
+    "sub_bifurcation": "",
+    "guidewords": "Boiler House,Water; Fuel oil/gas/coal/biomass; Boiler chemicals; Refractories; Lubricants; Steam; Hot water; Boiler blowdown; Flue gas/ash",
+    "category": "Other",
+    "process": "Burner firing, feed treatment dosing, combustion control, draft balancing, blowdown control, soot blowing, pressure regulation, condensate return handling",
+    "row_order": 230
+  },
+  {
+    "sno": "233",
+    "occupancy": "Dams",
+    "iib_code": "3003",
+    "sub_bifurcation": "",
+    "guidewords": "Dams,Concrete; Reinforcement steel; Gates; Stone/earth fill; Grouting material; Instrumentation; Water storage; Controlled water release; Irrigation/hydro support",
+    "category": "Infrastructure/Utilities",
+    "process": "Reservoir impounding, sluice gate operation, spillway discharge control, seepage monitoring, embankment compaction, grout curtain maintenance, sediment flushing",
+    "row_order": 231
+  },
+  {
+    "sno": "234",
+    "occupancy": "Electric Sub-Station",
+    "iib_code": "3005",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Sub-Station,Transformers; Switchgear; Insulators; Cables; Transformer oil; Batteries; Earthing material; Voltage transformation; Power distribution; Grid switching service",
+    "category": "Infrastructure/Utilities",
+    "process": "Voltage transformation, busbar switching, relay protection operation, circuit isolation, load transfer, feeder tripping, earthing switch operation, breaker testing",
+    "row_order": 232
+  },
+  {
+    "sno": "235",
+    "occupancy": "Loco Sheds",
+    "iib_code": "3005",
+    "sub_bifurcation": "",
+    "guidewords": "Loco Sheds,Locomotive spares; Diesel/lubricants; Cleaning agents; Brake blocks; Tools; Electrical spares; Serviced locomotives; Maintenance records; Repaired rail engines",
+    "category": "Other",
+    "process": "Locomotive inspection, traction motor servicing, brake testing, wheel profiling, underframe washing, bogie maintenance, fuel servicing, diagnostic testing",
+    "row_order": 233
+  },
+  {
+    "sno": "236",
+    "occupancy": "Electric Transmission / Distribution Lines",
+    "iib_code": "3006",
+    "sub_bifurcation": "",
+    "guidewords": "Electric Transmission / Distribution Lines,Conductors; Insulators; Towers/poles; Hardware fittings; Cables; Earthing strips; Transmitted electricity; Distributed power supply; Energized line network",
+    "category": "Infrastructure/Utilities",
+    "process": "Line stringing, conductor tensioning, insulator fitting, tower erection, sag correction, live-line maintenance, fault isolation, feeder energisation",
+    "row_order": 234
+  },
+  {
+    "sno": "237",
+    "occupancy": "Pipe lines (carrying water only)",
+    "iib_code": "3007",
+    "sub_bifurcation": "",
+    "guidewords": "Pipe lines (carrying water only),MS/DI/HDPE pipes; Valves; Gaskets; Flanges; Pumps; Coatings; Conveyed water; Water pipeline network; Water distribution service",
+    "category": "Infrastructure/Utilities",
+    "process": "Pressure zoning, line flushing, leak detection, valve chamber operation, flow balancing, hydrant testing, surge control, pipeline pigging",
+    "row_order": 235
+  },
+  {
+    "sno": "238",
+    "occupancy": "Pipe lines (others)",
+    "iib_code": "3008",
+    "sub_bifurcation": "",
+    "guidewords": "Pipe lines (others),CS/SS pipes; Product pipelines; Valves; Gaskets; Flanges; Corrosion coating; Pigging equipment; Conveyed liquids/gases; Pipeline transport service; Process transfer output",
+    "category": "Infrastructure/Utilities",
+    "process": "Scraper launching, pigging operation, cathodic protection monitoring, pressure testing, line purging, metering skid operation, leak survey, product transfer control",
+    "row_order": 236
+  },
+  {
+    "sno": "239",
+    "occupancy": "Pump Houses (Water)",
+    "iib_code": "3009",
+    "sub_bifurcation": "",
+    "guidewords": "Pump Houses (Water),Water; Pumps; Motors; Valves; Pipes; Control panels; Lubricants; Pumped water; Water pressure/flow output; Water supply service",
+    "category": "Infrastructure/Utilities",
+    "process": "Pump priming, suction lift control, discharge pressure regulation, flow switching, strainer cleaning, motor-pump alignment, standby pump changeover",
+    "row_order": 237
+  },
+  {
+    "sno": "240",
+    "occupancy": "Pump Houses (Others)",
+    "iib_code": "3010",
+    "sub_bifurcation": "",
+    "guidewords": "Pump Houses (Others),Process liquids; Pumps; Motors; Seals; Valves; Pipes; Lubricants; Pumped process fluids; Transfer service; Pressurized fluid output",
+    "category": "Infrastructure/Utilities",
+    "process": "Process-fluid transfer, seal flushing, suction filtration, discharge throttling, pump changeover, cavitation control, gland packing adjustment, flow metering",
+    "row_order": 238
+  },
+  {
+    "sno": "241",
+    "occupancy": "Railway tracks",
+    "iib_code": "3011",
+    "sub_bifurcation": "",
+    "guidewords": "Railway tracks,Rails; Sleepers; Ballast; Fish plates; Fasteners; Points/crossings; Rail track network; Train movement pathway; Maintained track section",
+    "category": "Infrastructure/Utilities",
+    "process": "Ballast tamping, rail welding, sleeper laying, track alignment, gauge correction, rail grinding, point setting, ultrasonic rail testing",
+    "row_order": 239
+  },
+  {
+    "sno": "242",
+    "occupancy": "Water Treatment Plants / Water Tanks",
+    "iib_code": "3013",
+    "sub_bifurcation": "",
+    "guidewords": "Water Treatment Plants / Water Tanks,Raw water; Alum/coagulants; Chlorine; Filter media; Activated carbon; Pumps; Treated water; Potable/process water; Sludge; Backwash water",
+    "category": "Infrastructure/Utilities",
+    "process": "Coagulation, flocculation, clarification, rapid sand filtration, chlorination, backwashing, sludge withdrawal, tank level control",
+    "row_order": 240
+  },
+  {
+    "sno": "243",
+    "occupancy": "Compressor Houses - Compressors handling air, Inert Gas and CO2",
+    "iib_code": "3015",
+    "sub_bifurcation": "",
+    "guidewords": "Compressor Houses - Compressors handling air, Inert Gas and CO2,Air/inert gas/CO2; Compressor oil; Filters; Dryers; Cooling water; Spares; Compressed air; Compressed inert gas/CO2; Dry gas output",
+    "category": "Other",
+    "process": "Intake filtration, multistage compression, intercooling, moisture separation, receiver charging, dryer operation, pressure regulation, condensate draining",
+    "row_order": 241
+  },
+  {
+    "sno": "244",
+    "occupancy": "Compressor Houses - Compressor (others)",
+    "iib_code": "3016",
+    "sub_bifurcation": "",
+    "guidewords": "Compressor Houses - Compressor (others),Process gas; Compressor oil; Seals; Filters; Cooling water; Spares; Compressed process gas; Pressurized gas supply",
+    "category": "Other",
+    "process": "Process-gas compression, seal gas management, suction scrubbing, interstage cooling, discharge pressure control, surge protection, gas dehydration",
+    "row_order": 242
+  },
+  {
+    "sno": "245",
+    "occupancy": "Boundary Walls - Made up of Combustible Material",
+    "iib_code": "3017",
+    "sub_bifurcation": "",
+    "guidewords": "Boundary Walls - Made up of Combustible Material,Timber; Plywood; Bamboo;Fasteners; Fire-retardant coating; Combustible boundary wall; Temporary enclosure; Site partition",
+    "category": "Infrastructure/Utilities",
+    "process": "Post fixing, panel fastening, preservative coating, bracing installation, temporary enclosure erection, joint nailing, section replacement",
+    "row_order": 243
+  },
+  {
+    "sno": "246",
+    "occupancy": "Boundary Walls - Others",
+    "iib_code": "3018",
+    "sub_bifurcation": "",
+    "guidewords": "Boundary Walls - Others,Bricks; Concrete blocks; Cement mortar; RCC; Steel fencing; Stone; Masonry boundary wall; RCC compound wall; Metal/stone enclosure",
+    "category": "Infrastructure/Utilities",
+    "process": "Trench excavation, footing casting, masonry laying, RCC column casting, plastering, coping installation, fencing anchorage, gate-post setting",
+    "row_order": 244
+  },
+  {
+    "sno": "247",
+    "occupancy": "Transporter's Godowns and Godowns of clearing and forwarding agents. (Materials stored in Godowns & Silos)",
+    "iib_code": "4005",
+    "sub_bifurcation": "",
+    "guidewords": "Transporter's Godowns and Godowns of clearing and forwarding agents. (Materials stored in Godowns & Silos),Stored consignments; Pallets; Packing materials; Forklift fuel/batteries; Warehouse racks; Warehousing service; Sorted consignments; Dispatch-ready goods",
+    "category": "Storage/Warehouse",
+    "process": "Consignment unloading, inward scanning, cross-docking, sortation, pallet racking, load consolidation, dock scheduling, outward loading",
+    "row_order": 245
+  },
+  {
+    "sno": "248",
+    "occupancy": "Storage of Coir Waste, Coir Fibre, Caddies (Materials stored in Godowns & Silos)",
+    "iib_code": "4006",
+    "sub_bifurcation": "",
+    "guidewords": "Storage of Coir Waste, Coir Fibre, Caddies (Materials stored in Godowns & Silos),Coir waste; Coir fibre; Caddies; Gunny bags; Baling twine; Stored coir fibre/waste; Packed caddies; Coir inventory",
+    "category": "Storage/Warehouse",
+    "process": "Fibre bale stacking, loose-fibre compaction, humidity-controlled stacking, bale turning, dust extraction, mechanical bale handling, covered heap formation",
+    "row_order": 246
+  },
+  {
+    "sno": "249",
+    "occupancy": "Gas Holders/ Bullets/spheres and storages for liquefied gases except for Nitrogen, Carbon dioxide and inert gases",
+    "iib_code": "4008",
+    "sub_bifurcation": "",
+    "guidewords": "Gas Holders/ Bullets/spheres and storages for liquefied gases except for Nitrogen, Carbon dioxide and inert gases,LPG/ammonia/chlorine or other liquefied gases; Pressure vessels; Valves; Safety fittings; Stored liquefied gas; Pressurized gas inventory; Gas supply output",
+    "category": "Infrastructure/Utilities",
+    "process": "Pressurised unloading, vapour balancing, liquid transfer pumping, tank gauging, pressure relief monitoring, leak checking, boil-off handling, vessel isolation",
+    "row_order": 247
+  },
+  {
+    "sno": "250",
+    "occupancy": "Gas Holders/ Vessels for Nitrogen, Carbon dioxide and inert gases",
+    "iib_code": "4009",
+    "sub_bifurcation": "",
+    "guidewords": "Gas Holders/ Vessels for Nitrogen, Carbon dioxide and inert gases,Nitrogen; CO2; Argon/helium; Pressure vessels; Regulators; Valves; Stored inert gases; Nitrogen/CO2 gas supply; Pressurized cylinder/vessel output",
+    "category": "Infrastructure/Utilities",
+    "process": "Cryogenic filling, vapourisation, pressure build-up operation, cylinder manifold charging, regulator control, purging, pressure relief monitoring, vessel isolation",
+    "row_order": 248
+  },
+  {
+    "sno": "251",
+    "occupancy": "Tanks containing liquids flashing at 32 degree C and below",
+    "iib_code": "4010",
+    "sub_bifurcation": "",
+    "guidewords": "Tanks containing liquids flashing at 32 degree C and below,Low-flash flammable liquids; Tank shells; Floating roofs; Flame arrestors; Valves; Foam system; Stored flammable liquids; Tank farm inventory; Controlled liquid dispatch",
+    "category": "Infrastructure/Utilities",
+    "process": "Bottom loading, floating roof operation, vapour recovery, nitrogen blanketing, tank gauging, transfer pumping, earthing during transfer, foam system testing",
+    "row_order": 249
+  },
+  {
+    "sno": "252",
+    "occupancy": "Tanks (others)",
+    "iib_code": "4011",
+    "sub_bifurcation": "",
+    "guidewords": "Tanks (others), open tank farms,Water/oils/chemicals with higher flash point; Tank plates; Valves; Level gauges; Coatings; Stored non-low-flash liquids; Bulk liquid inventory; Tank storage service",
+    "category": "Infrastructure/Utilities",
+    "process": "Bulk liquid receiving, tank gauging, transfer pumping, recirculation, sludge draining, heating coil operation, level monitoring, bund draining",
+    "row_order": 250
+  },
+  {
+    "sno": "257",
+    "occupancy": "Storage of Coir Waste, Coir Fibre, Caddies (Materials stored in Open)",
+    "iib_code": "4017",
+    "sub_bifurcation": "",
+    "guidewords": "Storage of Coir Waste, Coir Fibre, Caddies (Materials stored in Open),Coir waste; Coir fibre; Caddies; Tarpaulins; Wooden pallets; Bale ties; Open-stored coir materials; Coir bales; Caddies stock",
+    "category": "Storage/Warehouse",
+    "process": "Open bale stacking, loose heap formation, tarpaulin covering, windrow arrangement, mechanical heap turning, outdoor bale handling, moisture exposure control",
+    "row_order": 251
+  },
+  {
+    "sno": "258",
+    "occupancy": "Silent Risk",
+    "iib_code": "4900",
+    "sub_bifurcation": "",
+    "guidewords": "Silent Risk,In insurance, a silent risk refers to a situation where an insured property or business (like a factory or shop) becomes unoccupied or non-operational for an extended period, typically 30 consecutive days or more,Idle building; Unused machinery; Stored fixtures; Security systems; Fire protection equipment; Vacant/idle insured premises; Non-operational risk location",
+    "category": "Other",
+    "process": "Premises mothballing, utility isolation, periodic inspection, security patrol, fire system upkeep, machinery preservation, idle equipment rotation",
+    "row_order": 252
+  },
+  {
+    "sno": "259",
+    "occupancy": "Stone quarries",
+    "iib_code": "2178",
+    "sub_bifurcation": "",
+    "guidewords": "Extraction of stones followed by blastic and drilling,Rock deposits; Explosives; Drilling rods; Crusher liners; Diesel; Wire saws; Stone blocks; Crushed aggregates; Quarry dust; Boulder output",
+    "category": "Other",
+    "process": "Bench drilling, controlled blasting, rock breaking, primary crushing, screening, block dressing, wire sawing, haul-road loading",
+    "row_order": 253
+  },
+  {
+    "sno": "260",
+    "occupancy": "Roads",
+    "iib_code": "3012",
+    "sub_bifurcation": "",
+    "guidewords": "Roads, toll plaza,Bitumen; Aggregates; Sand; Cement; Steel; Road marking paint; Kerbstones; Road pavement; Asphalt/concrete road; Toll/roadway infrastructure",
+    "category": "Infrastructure/Utilities",
+    "process": "Subgrade preparation, granular sub-base laying, wet mix macadam laying, asphalt paving, roller compaction, kerb fixing, road marking, shoulder dressing",
+    "row_order": 254
+  },
+  {
+    "sno": "261",
+    "occupancy": "Textile Mills - Spinning mills",
+    "iib_code": "2189",
+    "sub_bifurcation": "",
+    "guidewords": "Manufacturing of yarn from raw fibers, carding ,drawing, roving, spinning anf twisting, bale opening,Cotton/Man‑made fibres, Oils, Spares, Yarn (carded/combed), Blended yarns",
+    "category": "Manufacturing",
+    "process": "Bale opening, blowroom cleaning, carding, combing, drawing, roving, ring spinning, autoconer winding",
+    "row_order": 255
+  },
+  {
+    "sno": "262",
+    "occupancy": "Cable Manufacturing",
+    "iib_code": "2026",
+    "sub_bifurcation": "",
+    "guidewords": "Cable manufacturing, XLPE Cables, PVC cables & wires , insulation of polymeric materials ,Copper/Aluminium wire rod, PVC/XLPE, Armouring steel, Sheathing compounds, Power cables, Control cables, Telecom cables",
+    "category": "Manufacturing",
+    "process": "Wire drawing, strand bunching, conductor annealing, insulation extrusion, core laying, armouring, sheath extrusion, spark testing",
+    "row_order": 256
+  },
+  {
+    "sno": "263",
+    "occupancy": "Carpenters, Wood wool Manufacturing, Furniture Manufacturing and other wood worker shops (excluding saw mill)",
+    "iib_code": "2034",
+    "sub_bifurcation": "",
+    "guidewords": "Carpenters, Wood wool Manufacturing, Furniture Manufacturing and other wood worker shops (excluding saw mill),Timber/Boards, Veneers, Adhesives, Hardware, Polishes, Furniture, Fixtures, Wood wool",
+    "category": "Manufacturing",
+    "process": "Wood cutting, jointing, turning, mortising, sanding, panel assembly, upholstery fixing, wood-wool shaving, varnish spraying",
+    "row_order": 257
+  },
+  {
+    "sno": "264",
+    "occupancy": "Sea Food / Meat Processing",
+    "iib_code": "2170",
+    "sub_bifurcation": "",
+    "guidewords": "Butchering/Evisceration, sea food manufacturing meat production,Fish/seafood; Meat carcasses; Ice; Brine; Packaging films; Cleaning chemicals; Processed seafood; Meat cuts; Frozen/chilled products; By-products",
+    "category": "Other",
+    "process": "Evisceration, filleting, deboning, brining, chilling, blast freezing, glazing, vacuum packing, cold-chain dispatch",
+    "row_order": 258
+  },
+  {
+    "sno": "265",
+    "occupancy": "Electronic Software Parks/Electronic Software Development Units",
+    "iib_code": "2073",
+    "sub_bifurcation": "",
+    "guidewords": "A software firm develops, designs, and maintains software applications, wesbites and mobile apps etc,Software applications; Websites; Mobile apps; Source code; Digital platforms; IT services; Data processing outputs; Technical support deliverables",
+    "category": "Service/Retail",
+    "process": "Requirement analysis, code development, application build, database configuration, version control, software testing, deployment, patch release",
+    "row_order": 259
+  },
+  {
+    "sno": "266",
+    "occupancy": "Cloth Processing units situated outside the compound of Textile mills and Cloth processing units which are not owned by the textile mills but are situated within the textile mills complex/compound.",
+    "iib_code": "2053",
+    "sub_bifurcation": "",
+    "guidewords": "dyeing and printing of fabrics, fabric processing, finishing of frabic and bleaching process,Grey fabric, Dyes, Auxiliaries, Chemicals, Dyed/printed/finished fabric",
+    "category": "Manufacturing",
+    "process": "Desizing, scouring, fabric bleaching, mercerising, jet dyeing, rotary screen printing, stenter finishing, sanforising, calendaring",
+    "row_order": 260
+  },
+  {
+    "sno": "267",
+    "occupancy": "Leather Goods Manufacturing (including boot/shoe)",
+    "iib_code": "2116",
+    "sub_bifurcation": "",
+    "guidewords": "leather fabric used as raw materials, leather shoes and boot manufacturing, leather bags, belts etc,Leather/hides, Soles, Adhesives, Threads, Linings, Hardware, Footwear, Belts, Bags, Leather accessories",
+    "category": "Manufacturing",
+    "process": "Pattern cutting, skiving, upper stitching, lasting, sole attachment, edge finishing, embossing, polishing, final assembly",
+    "row_order": 261
+  },
+  {
+    "sno": "268",
+    "occupancy": "Explosives / Blasting Factories",
+    "iib_code": "2078",
+    "sub_bifurcation": "",
+    "guidewords": "crackers, explosive items manufacturing, bombs , grenades etc,Ammonium nitrate, Fuel oil, Nitroglycerin, Stabilizers, Wrapping materials, ANFO, Emulsion explosives, Detonating cords",
+    "category": "Manufacturing",
+    "process": "Licensed energetic-material compounding, controlled cartridge filling, detonator-safe assembly handling, non-sparking pressing, drying under controlled conditions, batch segregation, safety packing",
+    "row_order": 262
+  },
+  {
+    "sno": "269",
+    "occupancy": "Aluminium, Zinc, Copper Factories",
+    "iib_code": "2008",
+    "sub_bifurcation": "Aluminium, Zinc, Copper Factories",
+    "guidewords": "Al ingots, Cu cathodes, Zn slabs, non-ferrous scrap, bauxite ore, cryolite, ZnO, Cu concentrate, Al dross, refractory bricks, anode carbon",
+    "category": "Manufacturing",
+    "process": "Charging scrap, smelting metal, flux skimming, molten metal casting, billet homogenizing, sheet rolling, profile extrusion, wire drawing",
+    "row_order": 263
+  },
+  {
+    "sno": "272",
+    "occupancy": "Engineering Workshop - Pipe Extruding, Stamping, etc. (With Furnace)",
+    "iib_code": "2224_1",
+    "sub_bifurcation": "Engineering Workshop - Pipe Extruding, Stamping, etc. (With Furnace)",
+    "guidewords": "Extrusion blanks, forming dies, alloy sheets, galvanizing bath, die lubricants, forging dies, press tools, Zn ingots, flux powders, furnace fuel",
+    "category": "Manufacturing",
+    "process": "Furnace charging, metal melting, billet reheating, extrusion pressing, die stamping, forging hammering, mould casting, hot-dip galvanizing",
+    "row_order": 264
+  },
+  {
+    "sno": "273",
+    "occupancy": "Engineering Workshop - Pipe Extruding, Stamping, etc. (Without Furnace)",
+    "iib_code": "2224_2",
+    "sub_bifurcation": "Engineering Workshop - Pipe Extruding, Stamping, etc. (Without Furnace)",
+    "guidewords": "Cold-rolled sheets, precision dies, hydraulic presses, cutting oil, jigs, formed parts, pressed components, fabricated items, surface cleaners",
+    "category": "Manufacturing",
+    "process": "Cold forming, pipe extrusion handling, hydraulic pressing, stamping, trimming, drilling, assembly fitting, surface cleaning",
+    "row_order": 265
+  },
+  {
+    "sno": "276",
+    "occupancy": "Sugar factories",
+    "iib_code": "2180",
+    "sub_bifurcation": "Sugar factories",
+    "guidewords": "Sugarcane stalks, cane juice, hydrated lime, SO₂, pressed bagasse, phosphoric acid, defoamers, antiscalants, sulphur",
+    "category": "Manufacturing",
+    "process": "Cane crushing, juice clarification, sulphitation, evaporation, crystallisation, centrifuging, sugar drying, bagging",
+    "row_order": 266
+  },
+  {
+    "sno": "277",
+    "occupancy": "Bakeries",
+    "iib_code": "2014",
+    "sub_bifurcation": "Bakeries",
+    "guidewords": "Wheat flour, baker’s yeast, cane sugar, palm oil, skimmed milk powder, vanilla essence, bread improvers, emulsifiers, preservatives, butter, eggs, honey",
+    "category": "Manufacturing",
+    "process": "Dough mixing, proofing, moulding, tray loading, oven baking, cooling, slicing, cream filling, wrapping, batch coding",
+    "row_order": 267
+  },
+  {
+    "sno": "278",
+    "occupancy": "Cattle feed Mill",
+    "iib_code": "2038",
+    "sub_bifurcation": "Cattle feed Mill",
+    "guidewords": "Maize grains, groundnut cake, rice bran, cane molasses, soybean meal, CaCO₃, salt, urea, methionine, lysine, mineral premix, vitamin premix",
+    "category": "Manufacturing",
+    "process": "Ingredient grinding, batch weighing, ribbon blending, molasses dosing, pelletizing, cooling, crumbling, screening, bag filling",
+    "row_order": 268
+  },
+  {
+    "sno": "279",
+    "occupancy": "Distilleries",
+    "iib_code": "2068",
+    "sub_bifurcation": "Distilleries",
+    "guidewords": "Cane molasses, maize grits, distillers yeast, α-amylase, boiler steam, fusel oil, methanol, ethanol, spent wash, yeast extract, enzyme preparations",
+    "category": "Manufacturing",
+    "process": "Mash preparation, yeast fermentation, wash distillation, rectification, fusel oil separation, spirit storage, denaturing, bottling",
+    "row_order": 269
+  },
+  {
+    "sno": "280",
+    "occupancy": "Breweries",
+    "iib_code": "2021",
+    "sub_bifurcation": "Breweries",
+    "guidewords": "Barley malt, Saaz hops, ale yeast, filtered water, rice adjuncts, CO₂, caramel color, isinglass, yeast nutrients, brewing salts, lactic acid, priming sugar",
+    "category": "Manufacturing",
+    "process": "Milling malt, mashing, lautering, wort boiling, fermentation, maturation, filtration, carbonation, kegging, bottle filling",
+    "row_order": 270
+  },
+  {
+    "sno": "281",
+    "occupancy": "Tanneries",
+    "iib_code": "2183",
+    "sub_bifurcation": "Tanneries",
+    "guidewords": "Salted cow hides, chromium sulphate, basic dyes, vegetable tannins, raw skins, lime, sodium sulphide, ammonium chloride, sodium bicarbonate",
+    "category": "Manufacturing",
+    "process": "Soaking, liming, fleshing, deliming, pickling, chrome tanning, dyeing, fatliquoring, drying, staking",
+    "row_order": 271
+  },
+  {
+    "sno": "284",
+    "occupancy": "Battery Manufacturing",
+    "iib_code": "2016",
+    "sub_bifurcation": "Battery Manufacturing",
+    "guidewords": "Pb alloy plates, H₂SO₄, PVC separators, PP containers, Li-ion cells, BMS circuits, PbO, distilled water, ebonite, battery acid, electrolyte salts, battery",
+    "category": "Manufacturing",
+    "process": "Plate pasting, grid casting, curing, cell assembly, electrolyte filling, formation charging, sealing, terminal welding, capacity testing",
+    "row_order": 272
+  },
+  {
+    "sno": "285",
+    "occupancy": "Cement Factories",
+    "iib_code": "2041",
+    "sub_bifurcation": "Cement Factories",
+    "guidewords": "Limestone rock, shale clay, gypsum stone, bituminous coal, pozzolanic fly ash, bauxite, iron ore fines, river sand, clinker, accelerators",
+    "category": "Manufacturing",
+    "process": "Raw meal grinding, preheating, kiln calcination, clinker cooling, gypsum blending, cement grinding, silo storage, rotary packing",
+    "row_order": 273
+  },
+  {
+    "sno": "286",
+    "occupancy": "Ceramic Factories",
+    "iib_code": "2042",
+    "sub_bifurcation": "Ceramic Factories",
+    "guidewords": "China clay, K-feldspar, flint, zirconium glaze, ceramic pigments, ball clay, kaolin, silica, borax, tin oxide, cobalt oxide",
+    "category": "Manufacturing",
+    "process": "Body preparation, slip casting, extrusion, pressing, drying, glazing, kiln firing, sorting, packing",
+    "row_order": 274
+  },
+  {
+    "sno": "287",
+    "occupancy": "Glass Manufacturing",
+    "iib_code": "2093",
+    "sub_bifurcation": "Glass Manufacturing",
+    "guidewords": "Silica sand, Na₂CO₃, dolomite, recycled cullet, limestone powder, feldspar, Sb₂O₃, Se, CeO₂, boric acid",
+    "category": "Manufacturing",
+    "process": "Batch melting, float forming, annealing, cutting, edge grinding, toughening, lamination, autoclave bonding, inspection",
+    "row_order": 275
+  },
+  {
+    "sno": "288",
+    "occupancy": "Paper and Cardboard Mills",
+    "iib_code": "2144",
+    "sub_bifurcation": "Paper and Cardboard Mills",
+    "guidewords": "Old newspaper, hardwood pulp, CaCO₃, corn starch, kraft linerboard, corrugating medium, softwood pulp, bleaching agents, sizing agents, rosin",
+    "category": "Manufacturing",
+    "process": "Pulping, screening, refining, sheet forming, press dewatering, dryer operation, calendaring, lamination, roll winding",
+    "row_order": 276
+  },
+  {
+    "sno": "289",
+    "occupancy": "Printing Press",
+    "iib_code": "2158",
+    "sub_bifurcation": "Printing Press",
+    "guidewords": "Coated paper, soy inks, Al plates, rubber blankets, isopropyl alcohol, newsprint, offset inks, UV inks, printing plates, fountain solution",
+    "category": "Manufacturing",
+    "process": "Plate making, sheet feeding, ink-water balancing, offset impression, drying, folding, cutting, binding, packing",
+    "row_order": 277
+  },
+  {
+    "sno": "290",
+    "occupancy": "Tile and Pottery works",
+    "iib_code": "2190",
+    "sub_bifurcation": "Tile and Pottery works",
+    "guidewords": "Ball clay, Na-feldspar, ceramic glaze, ceramic pigments, plaster moulds, fire clay, flint, whiting, zircon, SnO₂",
+    "category": "Manufacturing",
+    "process": "Clay preparation, moulding, pressing, drying, biscuit firing, glazing, final firing, sorting, packing",
+    "row_order": 278
+  },
+  {
+    "sno": "291",
+    "occupancy": "Tyres and Tubes Manufacturing",
+    "iib_code": "2196",
+    "sub_bifurcation": "Tyres and Tubes Manufacturing",
+    "guidewords": "Natural rubber latex, SBR rubber, carbon black N330, bead wire, nylon fabric, synthetic rubber, silica, ZnO, stearic acid, antioxidants",
+    "category": "Manufacturing",
+    "process": "Rubber mixing, calendaring, tread extrusion, bead building, tyre building, bladder curing, trimming, uniformity testing",
+    "row_order": 279
+  },
+  {
+    "sno": "292",
+    "occupancy": "Textile Mills",
+    "iib_code": "2211",
+    "sub_bifurcation": "Textile Mills",
+    "guidewords": "Egyptian cotton, polyester staple fiber, ring-spun yarn, reactive dyes, viscose fiber, acrylic fiber, nylon fiber, sizing agents, softeners",
+    "category": "Manufacturing",
+    "process": "Bale opening, carding, spinning, warping, weaving, desizing, dyeing, printing, stenter finishing",
+    "row_order": 280
+  },
+  {
+    "sno": "294",
+    "occupancy": "Electronic Goods Manufacturing",
+    "iib_code": "2072",
+    "sub_bifurcation": "Electronic Goods Manufacturing",
+    "guidewords": "FR-4 PCBs, SMD components, Pb-free solder, PVC wires, ABS casings, ICs, resistors, capacitors, transistors, connectors",
+    "category": "Manufacturing",
+    "process": "PCB assembly, soldering, component insertion, wire harnessing, enclosure fitting, functional testing, burn-in testing, final packing",
+    "row_order": 281
+  },
+  {
+    "sno": "297",
+    "occupancy": "Mattress and Pillow making",
+    "iib_code": "2125",
+    "sub_bifurcation": "Mattress and Pillow making",
+    "guidewords": "PU foam, long-staple cotton, coconut coir, Bonnell springs, memory foam, latex foam, kapok fiber, feather filling, quilting thread",
+    "category": "Manufacturing",
+    "process": "Foam cutting, spring assembly, quilting, panel stitching, filling, edge taping, compression packing, product inspection",
+    "row_order": 282
+  },
+  {
+    "sno": "298",
+    "occupancy": "Oil Extraction",
+    "iib_code": "2135",
+    "sub_bifurcation": "Oil Extraction",
+    "guidewords": "Groundnut kernels, hexane solvent, expellers, extractor cages, sunflower seeds, soybean seeds, expeller cake, miscella, de-oiled cake",
+    "category": "Manufacturing",
+    "process": "Seed cleaning, cracking, conditioning, expeller pressing, solvent extraction, miscella distillation, meal desolventising, crude oil filtration",
+    "row_order": 283
+  },
+  {
+    "sno": "299",
+    "occupancy": "Schools / Colleges",
+    "iib_code": "1005",
+    "sub_bifurcation": "Schools / Colleges",
+    "guidewords": "Classrooms, science labs, academic libraries, faculty lounges, student hostels, cafeterias, sports fields, computer labs, lecture halls, tutorial rooms",
+    "category": "Service/Retail",
+    "process": "Delivering lectures, conducting experiments, coding in labs, assembling students, circulating books, serving meals, administering exams, patrolling campus",
+    "row_order": 284
+  },
+  {
+    "sno": "300",
+    "occupancy": "Hospitals",
+    "iib_code": "1006",
+    "sub_bifurcation": "Hospitals",
+    "guidewords": "ICU beds, CT machines, X-ray tubes, ECG monitors, MRI scanners, ultrasound machines, OTs, recovery rooms, pharmacy counters, stethoscopes",
+    "category": "Service/Retail",
+    "process": "Admitting patients, performing examinations, conducting imaging, collecting samples, running lab tests, sterilizing instruments, segregating waste",
+    "row_order": 285
+  },
+  {
+    "sno": "301",
+    "occupancy": "Office premises",
+    "iib_code": "1007",
+    "sub_bifurcation": "Office premises",
+    "guidewords": "Ergonomic desks, desktop PCs, blade servers, laser printers, modular cubicles, digital files, pantry appliances, conference tables, whiteboards",
+    "category": "Service/Retail",
+    "process": "Processing documents, operating IT systems, scheduling meetings, printing/scanning, entering data, serving refreshments, handling visitors",
+    "row_order": 286
+  },
+  {
+    "sno": "302",
+    "occupancy": "Auditoriums / Planetarium",
+    "iib_code": "1008",
+    "sub_bifurcation": "Auditoriums / Planetarium",
+    "guidewords": "Tiered seating, stage rigging, LED spotlights, digital line arrays, 4K projectors, dome screens, DMX controllers, acoustic panels",
+    "category": "Service/Retail",
+    "process": "Scheduling shows, validating tickets, projecting content, adjusting lighting, mixing sound, arranging seating, guiding crowds, cleaning auditoriums",
+    "row_order": 287
+  },
+  {
+    "sno": "303",
+    "occupancy": "Amusement parks",
+    "iib_code": "1020",
+    "sub_bifurcation": "Amusement parks",
+    "guidewords": "Roller coaster tracks, PLC panels, snack bars, RFID gates, lap bar restraints, wave pools, ferris wheel, carousel, bumper cars",
+    "category": "Service/Retail",
+    "process": "Dispatching rides, controlling queues, checking restraints, operating cycles, issuing tickets, serving food, inspecting mechanics, managing crowds",
+    "row_order": 288
+  },
+  {
+    "sno": "304",
+    "occupancy": "Sports Galleries, Outdoor stadiums",
+    "iib_code": "1022",
+    "sub_bifurcation": "Sports Galleries, Outdoor stadiums",
+    "guidewords": "Concrete grandstands, LED floodlights, digital scoreboards, grass turf, metal barricades, goal posts, athletic tracks, spectator seats",
+    "category": "Service/Retail",
+    "process": "Scheduling events, admitting spectators, preparing fields, operating floodlights, updating scoreboards, routing crowds, managing seating",
+    "row_order": 289
+  },
+  {
+    "sno": "305",
+    "occupancy": "Cinema Film Production Studios",
+    "iib_code": "2048",
+    "sub_bifurcation": "Cinema Film Production Studios",
+    "guidewords": "Soundstage sets, LED grids, 8K cameras, foam props, wardrobe costumes, boom mics, green screens, dolly tracks, camera cranes",
+    "category": "Other",
+    "process": "Constructing sets, rigging lights, shooting scenes, recording sound, handling props, managing costumes, dismantling sets, scheduling shoots",
+    "row_order": 290
+  },
+  {
+    "sno": "306",
+    "occupancy": "Port Premises",
+    "iib_code": "2151",
+    "sub_bifurcation": "Port Premises",
+    "guidewords": "Concrete jetties, container cranes, belt conveyors, bulk cargo, shipping containers, mooring equipment, quay walls, fender systems",
+    "category": "Infrastructure/Utilities",
+    "process": "Berthing vessels, securing mooring, crane unloading, conveyor transferring, stacking containers, weighing cargo, staging customs",
+    "row_order": 291
+  },
+  {
+    "sno": "307",
+    "occupancy": "Multiplex Theatre Complexes",
+    "iib_code": "2229",
+    "sub_bifurcation": "Multiplex Theatre Complexes",
+    "guidewords": "Dolby Atmos screens, laser projectors, THX sound systems, recliner seats, popcorn counters, NFC readers, IMAX screens, 3D projectors",
+    "category": "Service/Retail",
+    "process": "Scheduling shows, projecting digital, scanning tickets, serving concessions, cleaning auditoriums, calibrating sound, maintaining equipment",
+    "row_order": 292
+  },
+  {
+    "sno": "308",
+    "occupancy": "Shopping Malls",
+    "iib_code": "2230",
+    "sub_bifurcation": "Shopping Malls",
+    "guidewords": "Anchor outlets, marble areas, glass escalators, high-speed lifts, VRF HVAC, food court stalls, retail stores, parking lots, security checkpoints",
+    "category": "Retail",
+    "process": "Operating stores, cleaning common areas, running HVAC, monitoring escalators, managing parking, screening security, maintaining facilities",
+    "row_order": 293
+  },
+  {
+    "sno": "309",
+    "occupancy": "Cafes & Restaurants",
+    "iib_code": "1017_1",
+    "sub_bifurcation": "Cafes & Restaurants",
+    "guidewords": "Basmati rice, seasonal vegetables, chicken breast, pasteurized milk, sunflower oil, induction cooktops, pulses, spices, cheese",
+    "category": "Retail",
+    "process": "Receiving ingredients, storing cold, cooking meals, frying items, baking desserts, preparing beverages, serving tables, packing takeaway",
+    "row_order": 294
+  },
+  {
+    "sno": "310",
+    "occupancy": "Hotels",
+    "iib_code": "1017_2",
+    "sub_bifurcation": "Hotels",
+    "guidewords": "King-size beds, linen sheets, teak furniture, walk-in pantry, laundry detergents, luxury toiletries, queen-size beds, towels",
+    "category": "Service/Retail",
+    "process": "Checking in guests, allocating rooms, housekeeping, changing linen, preparing meals, coordinating laundry, processing checkout",
+    "row_order": 295
+  },
+  {
+    "sno": "311",
+    "occupancy": "Confectioner and Sweet meat sellers",
+    "iib_code": "1017_3",
+    "sub_bifurcation": "Confectioner and Sweet meat sellers",
+    "guidewords": "Gulab jamun, kaju katli, dark chocolate, sugar candy, glass counters, refrigerated cabinets, rasgulla, jalebi, barfi, laddoo",
+    "category": "Retail",
+    "process": "Displaying sweets, rotating batches, weighing portions, packing boxes, billing customers, monitoring displays, handling orders",
+    "row_order": 296
+  },
+  {
+    "sno": "312",
+    "occupancy": "Resorts",
+    "iib_code": "1017_4",
+    "sub_bifurcation": "Resorts",
+    "guidewords": "Villa rooms, bamboo cottages, specialty restaurants, infinity pools, tropical landscaping, gym equipment, beach access, spa centers",
+    "category": "Service/Retail",
+    "process": "Checking in guests, allocating cottages, housekeeping, serving meals, operating pools, scheduling recreation, coordinating laundry",
+    "row_order": 297
+  },
+  {
+    "sno": "315",
+    "occupancy": "Motor Vehicle showroom (Commercial)",
+    "iib_code": "1026_1",
+    "sub_bifurcation": "Motor Vehicle showroom (Commercial)",
+    "guidewords": "Ashok Leyland trucks, display platforms, genuine spare parts, synthetic lubricants, service pit bays, Tata trucks, Mahindra trucks",
+    "category": "Retail",
+    "process": "Displaying vehicles, demonstrating features, documenting sales, inspecting PDI, repairing in bays, replacing parts, handing over deliveries",
+    "row_order": 298
+  },
+  {
+    "sno": "316",
+    "occupancy": "Motor Vehicle showroom (Private)",
+    "iib_code": "1026_2",
+    "sub_bifurcation": "Motor Vehicle showroom (Private)",
+    "guidewords": "Maruti cars, Royal Enfield bikes, OEM accessories, semi-synthetic oils, lift platforms, Hyundai cars, Honda cars, Yamaha bikes",
+    "category": "Retail",
+    "process": "Displaying models, coordinating test drives, booking orders, supporting registration, inspecting PDI, servicing vehicles, washing",
+    "row_order": 299
+  },
+  {
+    "sno": "317",
+    "occupancy": "Motor Vehicle Garages",
+    "iib_code": "2076_3",
+    "sub_bifurcation": "Motor Vehicle Garages",
+    "guidewords": "Customer vehicles, automotive lubricants, replacement spare parts, vehicle tyres, vehicle batteries, workshop tools, vehicle lifts",
+    "category": "Other",
+    "process": "Inspecting vehicles, changing oil, servicing brakes, tuning engines, replacing tyres, testing batteries, washing vehicles, closing job cards",
+    "row_order": 300
+  },
+  {
+    "sno": "318",
+    "occupancy": "Grain/seed disintegrating/crushing",
+    "iib_code": "2098_1",
+    "sub_bifurcation": "Grain/seed disintegrating/crushing",
+    "guidewords": "Wheat grains, oilseeds, seed cleaners, seed crushers, decorticators, grading screens, split seeds, husk, crushed grain",
+    "category": "Manufacturing",
+    "process": "Seed cleaning, conditioning, crushing, decortication, husk aspiration, sieve grading, kernel separation, bag filling",
+    "row_order": 301
+  },
+  {
+    "sno": "319",
+    "occupancy": "Dal mills",
+    "iib_code": "2098_2",
+    "sub_bifurcation": "Dal mills",
+    "guidewords": "Whole pulses, lentils, chickpeas, oil/water conditioners, emery rollers, sieves, dal splits, husk, pulse products",
+    "category": "Manufacturing",
+    "process": "Pulse cleaning, grain conditioning, impact dehulling, emery splitting, husk aspiration, dal polishing, grading, bag filling",
+    "row_order": 302
+  },
+  {
+    "sno": "320",
+    "occupancy": "Cigar and Cigarette Manufacturing",
+    "iib_code": "2045",
+    "sub_bifurcation": "Cigar and Cigarette Manufacturing",
+    "guidewords": "Virginia tobacco, rice paper, cellulose acetate filters, PVA adhesive, Al foil, corrugated cartons, leaf conditioners, blending agents",
+    "category": "Manufacturing",
+    "process": "Conditioning tobacco, cutting strips, blending mixes, making rods, attaching filters, tipping ends, packing cigarettes, wrapping cartons",
+    "row_order": 303
+  },
+  {
+    "sno": "321",
+    "occupancy": "Telephone Exchanges",
+    "iib_code": "2188",
+    "sub_bifurcation": "Telephone Exchanges",
+    "guidewords": "Digital switches, equipment racks, Cu cables, VRLA batteries, UPS, telecom panels, optical fibers, patch cords, network routers",
+    "category": "Infrastructure/Utilities",
+    "process": "Switching calls, routing signals, monitoring racks, operating backups, terminating cables, testing faults, maintaining network",
+    "row_order": 304
+  },
+  {
+    "sno": "322",
+    "occupancy": "Effluent/Sewage Treatment Plants",
+    "iib_code": "3004",
+    "sub_bifurcation": "Effluent/Sewage Treatment Plants",
+    "guidewords": "Raw sewage, submersible pumps, roots blowers, clarifiers, alum, aeration tanks, screening equipment, grit chambers, primary clarifiers",
+    "category": "Infrastructure/Utilities",
+    "process": "Screening wastewater, equalising flow, aerating water, biological treating, clarifying water, dewatering sludge, chlorinating effluent, discharging water",
+    "row_order": 305
+  },
+  {
+    "sno": "323",
+    "occupancy": "Wireless Transmitting Stations",
+    "iib_code": "3014",
+    "sub_bifurcation": "Wireless Transmitting Stations",
+    "guidewords": "UHF transmitters, parabolic antennas, guyed towers, coaxial feeders, gel batteries, control panels, VHF transmitters, microwave antennas",
+    "category": "Infrastructure/Utilities",
+    "process": "Transmitting signals, aligning antennas, tuning transmitters, testing feeders, inspecting towers, monitoring backups, cooling equipment",
+    "row_order": 306
+  },
+  {
+    "sno": "324",
+    "occupancy": "Electric Crematoriums",
+    "iib_code": "3019",
+    "sub_bifurcation": "Electric Crematoriums",
+    "guidewords": "Electric retort furnace, alumina bricks, stainless trolleys, ceramic ash trays, PLC panels, ventilation ducts, pollution control systems",
+    "category": "Infrastructure/Utilities",
+    "process": "Loading chamber, heating furnace, controlling combustion, cooling ash, collecting ashes, cleaning chamber, ventilating emissions",
+    "row_order": 307
+  },
+  {
+    "sno": "326",
+    "occupancy": "Transporter's Godowns (Open)",
+    "iib_code": "4016",
+    "sub_bifurcation": "Transporter's Godowns (Open)",
+    "guidewords": "Metal consignments, wooden skids, PVC tarpaulins, diesel forklifts, container trucks, plastic sheets, weatherproof covers",
+    "category": "Storage/Warehouse",
+    "process": "Unloading consignments, sorting goods, ground stacking, covering with tarpaulins, consolidating loads, coordinating docks, dispatching outward",
+    "row_order": 308
+  },
+  {
+    "sno": "327",
+    "occupancy": "Bus Terminus",
+    "iib_code": "4018",
+    "sub_bifurcation": "Bus Terminus",
+    "guidewords": "Concrete bus bays, passenger platforms, thermal printers, waiting lounges, marked parking, bus shelters, announcement systems",
+    "category": "Infrastructure/Utilities",
+    "process": "Allocating bays, boarding passengers, checking tickets, announcing platforms, parking buses, circulating traffic, managing queues",
+    "row_order": 309
+  },
+  {
+    "sno": "328",
+    "occupancy": "Vehicles stored in Open",
+    "iib_code": "4019",
+    "sub_bifurcation": "Vehicles stored in Open",
+    "guidewords": "Maruti cars, Tata trucks, Mahindra tractors, Honda two-wheelers, ignition keys, Pb-acid batteries, Toyota cars, Eicher tractors",
+    "category": "Storage/Warehouse",
+    "process": "Parking vehicles, isolating batteries, mapping stockyard, checking tyre pressure, starting engines, patrolling security, dispatching vehicles",
+    "row_order": 310
+  },
+  {
+    "sno": "331",
+    "occupancy": "Storage of Agro goods (grains & pulses)",
+    "iib_code": "4001_2",
+    "sub_bifurcation": "Storage of Agro goods (grains & pulses)",
+    "guidewords": "Wheat grains, tur pulses, parboiled paddy, basmati rice, HDPE bags,maize grains, soybean grains",
+    "category": "Storage/Warehouse",
+    "process": "Silo intake, unloading bags, moisture checking, stack formation, fumigation preparation, stock rotation, weighment, outward loading",
+    "row_order": 311
+  },
+  {
+    "sno": "332",
+    "occupancy": "Storage of Category I hazardous Goods (Agro)",
+    "iib_code": "4002_2",
+    "sub_bifurcation": "Storage of Category I hazardous Goods (Agro)",
+    "guidewords": "Sona masoori paddy, hybrid seeds, black pepper spices, PP woven bags, steel pallet racks, IR-64 paddy, mustard seeds, turmeric",
+    "category": "Storage/Warehouse",
+    "process": "Bag stacking, pallet racking, lot segregation, moisture monitoring, pest control, inward weighment, stock rotation, dock loading",
+    "row_order": 312
+  },
+  {
+    "sno": "333",
+    "occupancy": "Transporters Godowns (Building only)",
+    "iib_code": "4005_1",
+    "sub_bifurcation": "Transporters Godowns (Building only)",
+    "guidewords": "RCC structure, loading dock canopies, sectional doors, trapezoidal roofing, MS racks, fiber cabin, drainage systems, firefighting systems",
+    "category": "Storage/Warehouse",
+    "process": "Building inspection, dock access control, shutter operation, bay allocation, structural upkeep, housekeeping, security monitoring",
+    "row_order": 313
+  },
+  {
+    "sno": "334",
+    "occupancy": "Cold Storage - Fruit/Vegetables/Spices/Sea Foods/Milk",
+    "iib_code": "4007_1",
+    "sub_bifurcation": "Cold Storage - Fruit/Vegetables/Spices/Sea Foods/Milk",
+    "guidewords": "Alphonso mangoes, broccoli florets, cardamom pods, prawn blocks, paneer blocks, PUF panels, screw compressors, Kesar mangoes",
+    "category": "Storage/Warehouse",
+    "process": "Receiving inspection, pre-cooling, blast freezing, humidity control, ripening chamber operation, cold-room stacking, temperature monitoring",
+    "row_order": 314
+  }
+]
